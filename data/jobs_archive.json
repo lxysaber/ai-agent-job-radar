@@ -1,5 +1,113 @@
 [
   {
+    "dedup_key": "3a6aae8970c029c9",
+    "source_id": "nk-social",
+    "company_name": "天宸",
+    "title": "经理助理",
+    "location": "西安",
+    "official_url": "https://www.nowcoder.com/jobs/detail/319130?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-28T07:39:41.575305+00:00",
+    "last_seen": "2026-11-28T07:39:41.575305+00:00",
+    "archived_at": "2026-11-29T07:16:46.689416+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "8d9d8823c5ecb129",
+    "source_id": "nk-social",
+    "company_name": "TT语音",
+    "title": "Agent 应用开发工程师（AI 社交方向）",
+    "location": "广州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/466818?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-28T07:39:41.575305+00:00",
+    "last_seen": "2026-11-28T07:39:41.575305+00:00",
+    "archived_at": "2026-11-29T07:16:46.689416+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "c83098cd9958f108",
+    "source_id": "nk-social",
+    "company_name": "志源",
+    "title": "电源工程师",
+    "location": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/367326?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-28T07:39:41.575305+00:00",
+    "last_seen": "2026-11-28T07:39:41.575305+00:00",
+    "archived_at": "2026-11-29T07:16:46.689416+00:00",
+    "match_score": 10
+  },
+  {
+    "dedup_key": "4d1f86603863f7f5",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "系统架构设计岗",
+    "location": "天津",
+    "official_url": "https://www.iguopin.com/job/detail?id=209209565563061154",
+    "first_seen": "2026-11-03T06:41:27.174681+00:00",
+    "last_seen": "2026-11-28T07:39:41.575305+00:00",
+    "archived_at": "2026-11-29T07:16:46.689416+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "1e9aa710bf163881",
+    "source_id": "nk-social",
+    "company_name": "深圳市乐有家房产交易有限公司下步庙分公司",
+    "title": "房产销售+底薪9000+分成+月休6天+福利",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/339246?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-28T07:39:41.575305+00:00",
+    "last_seen": "2026-11-28T07:39:41.575305+00:00",
+    "archived_at": "2026-11-29T07:16:46.689416+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "d61a21e7e5268442",
+    "source_id": "nk-social",
+    "company_name": "上海鸿杰科技有限公司",
+    "title": "FDE前沿部署工程师（中级）",
+    "location": "上海",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476356?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-28T07:39:41.575305+00:00",
+    "last_seen": "2026-11-28T07:39:41.575305+00:00",
+    "archived_at": "2026-11-29T07:16:46.689416+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "7dfb9ba80c8c1a03",
+    "source_id": "nk-social",
+    "company_name": "TT语音",
+    "title": "算法工程师（ai音乐）",
+    "location": "广州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/466505?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-28T07:39:41.575305+00:00",
+    "last_seen": "2026-11-28T07:39:41.575305+00:00",
+    "archived_at": "2026-11-29T07:16:46.689416+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "4ac498dc6deb8b34",
+    "source_id": "nk-social",
+    "company_name": "上海鸿杰科技有限公司",
+    "title": "系统架构师",
+    "location": "上海",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476355?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-28T07:39:41.575305+00:00",
+    "last_seen": "2026-11-28T07:39:41.575305+00:00",
+    "archived_at": "2026-11-29T07:16:46.689416+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "799e257d9908178c",
+    "source_id": "nk-social",
+    "company_name": "南京元数信息技术有限公司",
+    "title": "全栈开发（FDE）",
+    "location": "南京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476417?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-28T07:39:41.575305+00:00",
+    "last_seen": "2026-11-28T07:39:41.575305+00:00",
+    "archived_at": "2026-11-29T07:16:46.689416+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "d246a15a42d08bc4",
     "source_id": "nk-social",
     "company_name": "北京小港科技",
@@ -1128,18 +1236,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "3a6aae8970c029c9",
-    "source_id": "nk-social",
-    "company_name": "天宸",
-    "title": "经理助理",
-    "location": "西安",
-    "official_url": "https://www.nowcoder.com/jobs/detail/319130?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-16T06:19:13.475859+00:00",
-    "last_seen": "2026-11-16T06:19:13.475859+00:00",
-    "archived_at": "2026-11-18T07:19:40.857090+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "957d952aa093008f",
     "source_id": "cn-iguopin",
     "company_name": "钢研智行（北京）科技有限公司",
@@ -1389,18 +1485,6 @@
     "first_seen": "2026-11-09T06:16:33.519847+00:00",
     "last_seen": "2026-11-09T06:16:33.519847+00:00",
     "archived_at": "2026-11-10T07:10:31.670673+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "8d9d8823c5ecb129",
-    "source_id": "nk-social",
-    "company_name": "TT语音",
-    "title": "Agent 应用开发工程师（AI 社交方向）",
-    "location": "广州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/466818?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-08T05:54:56.313959+00:00",
-    "last_seen": "2026-11-08T05:54:56.313959+00:00",
-    "archived_at": "2026-11-09T06:16:33.519847+00:00",
     "match_score": 0
   },
   {
@@ -1726,18 +1810,6 @@
     "last_seen": "2026-11-03T06:41:27.174681+00:00",
     "archived_at": "2026-11-04T06:08:55.983851+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "c83098cd9958f108",
-    "source_id": "nk-social",
-    "company_name": "志源",
-    "title": "电源工程师",
-    "location": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/367326?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-02T05:55:49.197974+00:00",
-    "last_seen": "2026-11-02T05:55:49.197974+00:00",
-    "archived_at": "2026-11-03T06:41:27.174681+00:00",
-    "match_score": 10
   },
   {
     "dedup_key": "75824c368bdd7eb0",
@@ -2076,18 +2148,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "4d1f86603863f7f5",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "系统架构设计岗",
-    "location": "天津",
-    "official_url": "https://www.iguopin.com/job/detail?id=209209565563061154",
-    "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-10-31T05:33:00.865508+00:00",
-    "archived_at": "2026-11-01T05:56:13.600090+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "ebfeb4111c2a6483",
     "source_id": "cn-iguopin",
     "company_name": "国投（北京）科技创新有限公司",
@@ -2203,18 +2263,6 @@
     "location": "烟台",
     "official_url": "https://www.iguopin.com/job/detail?id=195585778355539663",
     "first_seen": "2026-10-20T04:43:05.826847+00:00",
-    "last_seen": "2026-10-30T05:40:57.942716+00:00",
-    "archived_at": "2026-10-31T05:33:00.865508+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "1e9aa710bf163881",
-    "source_id": "nk-social",
-    "company_name": "深圳市乐有家房产交易有限公司下步庙分公司",
-    "title": "房产销售+底薪9000+分成+月休6天+福利",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/339246?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-30T05:40:57.942716+00:00",
     "last_seen": "2026-10-30T05:40:57.942716+00:00",
     "archived_at": "2026-10-31T05:33:00.865508+00:00",
     "match_score": 0
