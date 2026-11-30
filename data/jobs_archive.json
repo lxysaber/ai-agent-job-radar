@@ -1,5 +1,113 @@
 [
   {
+    "dedup_key": "15fc9dcba5f34a2e",
+    "source_id": "nk-social",
+    "company_name": "上海科之锐人才咨询有限公司",
+    "title": "前端开发工程师",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/304099?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-29T07:16:46.689416+00:00",
+    "last_seen": "2026-11-29T07:16:46.689416+00:00",
+    "archived_at": "2026-11-30T08:07:19.369531+00:00",
+    "match_score": 20
+  },
+  {
+    "dedup_key": "fb55353e14a0fd4d",
+    "source_id": "nk-social",
+    "company_name": "链家地产",
+    "title": "上市公司 招聘大客户经理离家近收入高上五险一金",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/192300?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-29T07:16:46.689416+00:00",
+    "last_seen": "2026-11-29T07:16:46.689416+00:00",
+    "archived_at": "2026-11-30T08:07:19.369531+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "035460d7b985a729",
+    "source_id": "nk-social",
+    "company_name": "上海科之锐人才咨询有限公司",
+    "title": "软件测试工程师（线上面试）",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/310682?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-29T07:16:46.689416+00:00",
+    "last_seen": "2026-11-29T07:16:46.689416+00:00",
+    "archived_at": "2026-11-30T08:07:19.369531+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "a4d502bac5ca6ed1",
+    "source_id": "nk-social",
+    "company_name": "链家地产",
+    "title": "北京 上市公司 五险一金 多了一险一金出游多 招聘营销顾问",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/190631?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-11-29T07:16:46.689416+00:00",
+    "last_seen": "2026-11-29T07:16:46.689416+00:00",
+    "archived_at": "2026-11-30T08:07:19.369531+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "55e23511e927c98a",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "数据产品设计岗",
+    "location": "上海-浦东新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=172996912369107070",
+    "first_seen": "2026-10-15T04:31:48.713414+00:00",
+    "last_seen": "2026-11-29T07:16:46.689416+00:00",
+    "archived_at": "2026-11-30T08:07:19.369531+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "5f0fd293edcecc6e",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "培训管理岗",
+    "location": "上海-浦东新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=172996916261421182",
+    "first_seen": "2026-10-15T04:31:48.713414+00:00",
+    "last_seen": "2026-11-29T07:16:46.689416+00:00",
+    "archived_at": "2026-11-30T08:07:19.369531+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "865a778b2e44e445",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "创新规划处负责人",
+    "location": "上海-浦东新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=172996913593843838",
+    "first_seen": "2026-10-15T04:31:48.713414+00:00",
+    "last_seen": "2026-11-29T07:16:46.689416+00:00",
+    "archived_at": "2026-11-30T08:07:19.369531+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "b460a1ca330cd214",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "子公司财务专员\n (上海、重庆）",
+    "location": "上海-浦东新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=172996917586821246",
+    "first_seen": "2026-10-15T04:31:48.713414+00:00",
+    "last_seen": "2026-11-29T07:16:46.689416+00:00",
+    "archived_at": "2026-11-30T08:07:19.369531+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "4fa2976a3e829c02",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "招聘管理岗",
+    "location": "上海-浦东新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=172996916462747774",
+    "first_seen": "2026-10-15T04:31:48.713414+00:00",
+    "last_seen": "2026-11-29T07:16:46.689416+00:00",
+    "archived_at": "2026-11-30T08:07:19.369531+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "3a6aae8970c029c9",
     "source_id": "nk-social",
     "company_name": "天宸",
@@ -456,18 +564,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "15fc9dcba5f34a2e",
-    "source_id": "nk-social",
-    "company_name": "上海科之锐人才咨询有限公司",
-    "title": "前端开发工程师",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/304099?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-21T06:58:43.391802+00:00",
-    "last_seen": "2026-11-22T06:39:05.294765+00:00",
-    "archived_at": "2026-11-23T07:27:41.694430+00:00",
-    "match_score": 20
-  },
-  {
     "dedup_key": "cb0d97ce72c886b7",
     "source_id": "nk-social",
     "company_name": "吉林省天麒信息工程有限公司",
@@ -478,18 +574,6 @@
     "last_seen": "2026-11-22T06:39:05.294765+00:00",
     "archived_at": "2026-11-23T07:27:41.694430+00:00",
     "match_score": 10
-  },
-  {
-    "dedup_key": "fb55353e14a0fd4d",
-    "source_id": "nk-social",
-    "company_name": "链家地产",
-    "title": "上市公司 招聘大客户经理离家近收入高上五险一金",
-    "location": "北京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/192300?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-22T06:39:05.294765+00:00",
-    "last_seen": "2026-11-22T06:39:05.294765+00:00",
-    "archived_at": "2026-11-23T07:27:41.694430+00:00",
-    "match_score": 0
   },
   {
     "dedup_key": "d12b865a30550885",
@@ -705,18 +789,6 @@
     "first_seen": "2026-11-20T07:05:52.669146+00:00",
     "last_seen": "2026-11-20T07:05:52.669146+00:00",
     "archived_at": "2026-11-21T06:58:43.391802+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "035460d7b985a729",
-    "source_id": "nk-social",
-    "company_name": "上海科之锐人才咨询有限公司",
-    "title": "软件测试工程师（线上面试）",
-    "location": "北京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/310682?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-11-19T07:16:59.309164+00:00",
-    "archived_at": "2026-11-20T07:05:52.669146+00:00",
     "match_score": 0
   },
   {
@@ -2970,18 +3042,6 @@
     "title": "Java（接受无经验/导师带教/周末双休）",
     "location": "南京",
     "official_url": "https://www.nowcoder.com/jobs/detail/451693?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-19T04:34:22.682313+00:00",
-    "last_seen": "2026-10-19T04:34:22.682313+00:00",
-    "archived_at": "2026-10-20T04:43:05.826847+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "a4d502bac5ca6ed1",
-    "source_id": "nk-social",
-    "company_name": "链家地产",
-    "title": "北京 上市公司 五险一金 多了一险一金出游多 招聘营销顾问",
-    "location": "北京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/190631?deliverSource=1&pageSource=5001&channel=npJobTab",
     "first_seen": "2026-10-19T04:34:22.682313+00:00",
     "last_seen": "2026-10-19T04:34:22.682313+00:00",
     "archived_at": "2026-10-20T04:43:05.826847+00:00",
@@ -11136,18 +11196,6 @@
     "match_score": 42
   },
   {
-    "dedup_key": "55e23511e927c98a",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "数据产品设计岗",
-    "location": "上海-浦东新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=172996912369107070",
-    "first_seen": "2026-09-01T05:02:48.267310+00:00",
-    "last_seen": "2026-09-01T05:02:48.267310+00:00",
-    "archived_at": "2026-09-02T04:27:52.579808+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "272150a6dd548b6e",
     "source_id": "cn-iguopin",
     "company_name": "中远海运（广州）有限公司",
@@ -11208,18 +11256,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "5f0fd293edcecc6e",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "培训管理岗",
-    "location": "上海-浦东新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=172996916261421182",
-    "first_seen": "2026-09-01T05:02:48.267310+00:00",
-    "last_seen": "2026-09-01T05:02:48.267310+00:00",
-    "archived_at": "2026-09-02T04:27:52.579808+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "79f91a1c7ad48ed0",
     "source_id": "cn-iguopin",
     "company_name": "国家工业信息安全发展研究中心",
@@ -11274,18 +11310,6 @@
     "title": "科技成果转化岗",
     "location": "上海-浦东新区",
     "official_url": "https://www.iguopin.com/job/detail?id=202669627350713008",
-    "first_seen": "2026-09-01T05:02:48.267310+00:00",
-    "last_seen": "2026-09-01T05:02:48.267310+00:00",
-    "archived_at": "2026-09-02T04:27:52.579808+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "865a778b2e44e445",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "创新规划处负责人",
-    "location": "上海-浦东新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=172996913593843838",
     "first_seen": "2026-09-01T05:02:48.267310+00:00",
     "last_seen": "2026-09-01T05:02:48.267310+00:00",
     "archived_at": "2026-09-02T04:27:52.579808+00:00",
@@ -11358,18 +11382,6 @@
     "title": "养老规划师",
     "location": "昆明-盘龙区",
     "official_url": "https://www.iguopin.com/job/detail?id=210967959517006118",
-    "first_seen": "2026-09-01T05:02:48.267310+00:00",
-    "last_seen": "2026-09-01T05:02:48.267310+00:00",
-    "archived_at": "2026-09-02T04:27:52.579808+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "b460a1ca330cd214",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "子公司财务专员\n (上海、重庆）",
-    "location": "上海-浦东新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=172996917586821246",
     "first_seen": "2026-09-01T05:02:48.267310+00:00",
     "last_seen": "2026-09-01T05:02:48.267310+00:00",
     "archived_at": "2026-09-02T04:27:52.579808+00:00",
