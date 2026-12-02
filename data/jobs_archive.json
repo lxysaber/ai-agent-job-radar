@@ -1,5 +1,125 @@
 [
   {
+    "dedup_key": "5fd34cde8e9c2cc3",
+    "source_id": "nk-social",
+    "company_name": "同花顺",
+    "title": "AI视频产品经理",
+    "location": "杭州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/392100?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "dcc41d0f24d08e52",
+    "source_id": "nk-social",
+    "company_name": "链家地产",
+    "title": "链家总部招募置业顾问",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/172878?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "bb6c5f2b4b7599c5",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "综合组员工岗",
+    "location": "天津",
+    "official_url": "https://www.iguopin.com/job/detail?id=209208149700248475",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "e08ed34093897980",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "数据产品与解决方案岗",
+    "location": "天津",
+    "official_url": "https://www.iguopin.com/job/detail?id=209210227071910814",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "e2ca42f52bab0bdf",
+    "source_id": "nk-social",
+    "company_name": "北京潞晨科技有限公司",
+    "title": "高级安全工程师",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476591?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "5f2cd664fb2916cf",
+    "source_id": "nk-social",
+    "company_name": "腾娱互动",
+    "title": "光环-和平精英-商业化美宣（成都）",
+    "location": "成都",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476565?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "c8bb84fce84504bc",
+    "source_id": "nk-social",
+    "company_name": "慧策（掌上先机）",
+    "title": "电商独角兽-广深-实施项目经理(J14832)",
+    "location": "广州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/474692?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "03ec2a7948b6f50e",
+    "source_id": "nk-social",
+    "company_name": "TT语音",
+    "title": "AI产品经理（AI音乐-Tunee）",
+    "location": "广州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/471023?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "955146649c721239",
+    "source_id": "nk-social",
+    "company_name": "陕西极兔海风供应链有限公司",
+    "title": "Java",
+    "location": "上海",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476594?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "33a35ac365b78e38",
+    "source_id": "nk-social",
+    "company_name": "慧策（掌上先机）",
+    "title": "千人独角兽-电商SaasERP-实施项目经理(J14833)",
+    "location": "天津",
+    "official_url": "https://www.nowcoder.com/jobs/detail/474766?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-01T15:58:09.055664+00:00",
+    "archived_at": "2026-12-02T21:35:54.678382+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "d246a15a42d08bc4",
     "source_id": "nk-social",
     "company_name": "北京小港科技",
@@ -732,36 +852,12 @@
     "match_score": 10
   },
   {
-    "dedup_key": "5fd34cde8e9c2cc3",
-    "source_id": "nk-social",
-    "company_name": "同花顺",
-    "title": "AI视频产品经理",
-    "location": "杭州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/392100?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-21T06:58:43.391802+00:00",
-    "last_seen": "2026-11-21T06:58:43.391802+00:00",
-    "archived_at": "2026-11-22T06:39:05.294765+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "bf972b619aed5dcf",
     "source_id": "nk-social",
     "company_name": "河南路政商业运营服务有限公司",
     "title": "招聘专员 郑州中原区 有五险",
     "location": "郑州",
     "official_url": "https://www.nowcoder.com/jobs/detail/442159?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-21T06:58:43.391802+00:00",
-    "last_seen": "2026-11-21T06:58:43.391802+00:00",
-    "archived_at": "2026-11-22T06:39:05.294765+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "dcc41d0f24d08e52",
-    "source_id": "nk-social",
-    "company_name": "链家地产",
-    "title": "链家总部招募置业顾问",
-    "location": "北京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/172878?deliverSource=1&pageSource=5001&channel=npJobTab",
     "first_seen": "2026-11-21T06:58:43.391802+00:00",
     "last_seen": "2026-11-21T06:58:43.391802+00:00",
     "archived_at": "2026-11-22T06:39:05.294765+00:00",
@@ -1704,18 +1800,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "bb6c5f2b4b7599c5",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "综合组员工岗",
-    "location": "天津",
-    "official_url": "https://www.iguopin.com/job/detail?id=209208149700248475",
-    "first_seen": "2026-11-05T06:37:55.110069+00:00",
-    "last_seen": "2026-11-07T05:52:57.380858+00:00",
-    "archived_at": "2026-11-08T05:54:56.313959+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "4775ac8aab9b653d",
     "source_id": "nk-social",
     "company_name": "元戎启行",
@@ -1809,18 +1893,6 @@
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
     "last_seen": "2026-11-06T06:33:51.565861+00:00",
     "archived_at": "2026-11-07T05:52:57.380858+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "e08ed34093897980",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "数据产品与解决方案岗",
-    "location": "天津",
-    "official_url": "https://www.iguopin.com/job/detail?id=209210227071910814",
-    "first_seen": "2026-11-05T06:37:55.110069+00:00",
-    "last_seen": "2026-11-05T06:37:55.110069+00:00",
-    "archived_at": "2026-11-06T06:33:51.565861+00:00",
     "match_score": 0
   },
   {
