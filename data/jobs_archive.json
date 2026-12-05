@@ -1,5 +1,65 @@
 [
   {
+    "dedup_key": "374338f233981e77",
+    "source_id": "nk-social",
+    "company_name": "上海科之锐人才咨询有限公司",
+    "title": "测试工程师",
+    "location": "西安",
+    "official_url": "https://www.nowcoder.com/jobs/detail/309905?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-04T01:00:51.161636+00:00",
+    "last_seen": "2026-12-04T01:00:51.161636+00:00",
+    "archived_at": "2026-12-05T07:36:40.553761+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "8d662077f2c51f95",
+    "source_id": "nk-social",
+    "company_name": "深圳市乐有家房产交易有限公司下步庙分公司",
+    "title": "销售顾问+9000+分成+快速晋升",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/339244?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-04T01:00:51.161636+00:00",
+    "last_seen": "2026-12-04T01:00:51.161636+00:00",
+    "archived_at": "2026-12-05T07:36:40.553761+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "6c25ad2c294e8ea1",
+    "source_id": "nk-social",
+    "company_name": "北京外企德科人力资源服务上海有限公司",
+    "title": "C/C++/嵌入式软件开发，全国可推",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476437?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-04T01:00:51.161636+00:00",
+    "last_seen": "2026-12-04T01:00:51.161636+00:00",
+    "archived_at": "2026-12-05T07:36:40.553761+00:00",
+    "match_score": 40
+  },
+  {
+    "dedup_key": "803ea6977163f75a",
+    "source_id": "nk-social",
+    "company_name": "腾娱互动",
+    "title": "腾娱-交互设计师-王者营地海外版",
+    "location": "成都",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477166?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-04T01:00:51.161636+00:00",
+    "last_seen": "2026-12-04T01:00:51.161636+00:00",
+    "archived_at": "2026-12-05T07:36:40.553761+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "ad5a8e84f988d65a",
+    "source_id": "nk-social",
+    "company_name": "翼芯华创（北京）科技有限公司",
+    "title": "端侧AI算法工程师（视觉/VLA/世界模型）（2人）",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477164?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-04T01:00:51.161636+00:00",
+    "last_seen": "2026-12-04T01:00:51.161636+00:00",
+    "archived_at": "2026-12-05T07:36:40.553761+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "6c721341979fb318",
     "source_id": "nk-social",
     "company_name": "北京外企德科人力资源服务上海有限公司",
@@ -954,18 +1014,6 @@
     "title": "招聘专员 郑州中原区 有五险",
     "location": "郑州",
     "official_url": "https://www.nowcoder.com/jobs/detail/442159?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-21T06:58:43.391802+00:00",
-    "last_seen": "2026-11-21T06:58:43.391802+00:00",
-    "archived_at": "2026-11-22T06:39:05.294765+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "374338f233981e77",
-    "source_id": "nk-social",
-    "company_name": "上海科之锐人才咨询有限公司",
-    "title": "测试工程师",
-    "location": "西安",
-    "official_url": "https://www.nowcoder.com/jobs/detail/309905?deliverSource=1&pageSource=5001&channel=npJobTab",
     "first_seen": "2026-11-21T06:58:43.391802+00:00",
     "last_seen": "2026-11-21T06:58:43.391802+00:00",
     "archived_at": "2026-11-22T06:39:05.294765+00:00",
@@ -4701,18 +4749,6 @@
     "first_seen": "2026-10-07T05:53:02.947025+00:00",
     "last_seen": "2026-10-07T05:53:02.947025+00:00",
     "archived_at": "2026-10-08T05:56:58.629133+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "8d662077f2c51f95",
-    "source_id": "nk-social",
-    "company_name": "深圳市乐有家房产交易有限公司下步庙分公司",
-    "title": "销售顾问+9000+分成+快速晋升",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/339244?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-06T06:15:08.550795+00:00",
-    "last_seen": "2026-10-06T06:15:08.550795+00:00",
-    "archived_at": "2026-10-07T05:53:02.947025+00:00",
     "match_score": 0
   },
   {
