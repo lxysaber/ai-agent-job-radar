@@ -1,5 +1,17 @@
 [
   {
+    "dedup_key": "4d1f86603863f7f5",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "系统架构设计岗",
+    "location": "天津",
+    "official_url": "https://www.iguopin.com/job/detail?id=209209565563061154",
+    "first_seen": "2026-12-01T15:58:09.055664+00:00",
+    "last_seen": "2026-12-06T07:23:35.227632+00:00",
+    "archived_at": "2026-12-07T07:57:58.299234+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "374338f233981e77",
     "source_id": "nk-social",
     "company_name": "上海科之锐人才咨询有限公司",
@@ -562,18 +574,6 @@
     "last_seen": "2026-11-28T07:39:41.575305+00:00",
     "archived_at": "2026-11-29T07:16:46.689416+00:00",
     "match_score": 10
-  },
-  {
-    "dedup_key": "4d1f86603863f7f5",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "系统架构设计岗",
-    "location": "天津",
-    "official_url": "https://www.iguopin.com/job/detail?id=209209565563061154",
-    "first_seen": "2026-11-03T06:41:27.174681+00:00",
-    "last_seen": "2026-11-28T07:39:41.575305+00:00",
-    "archived_at": "2026-11-29T07:16:46.689416+00:00",
-    "match_score": 0
   },
   {
     "dedup_key": "d61a21e7e5268442",
