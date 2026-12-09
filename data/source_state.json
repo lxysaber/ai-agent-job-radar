@@ -2,34 +2,34 @@
   "wd-nvidia": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:52:23.065981+00:00",
+    "last_success_at": "2026-12-09T11:10:40.131849+00:00",
     "last_error": "",
-    "last_count": 2,
+    "last_count": 3,
     "peak_count": 7,
     "alert": ""
   },
   "cn-bytedance": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:54:36.378236+00:00",
+    "last_success_at": "2026-12-09T11:12:21.319864+00:00",
     "last_error": "",
-    "last_count": 721,
+    "last_count": 719,
     "peak_count": 728,
     "alert": ""
   },
   "cn-tencent": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:54:59.180206+00:00",
+    "last_success_at": "2026-12-09T11:12:39.587461+00:00",
     "last_error": "",
-    "last_count": 371,
+    "last_count": 378,
     "peak_count": 384,
     "alert": ""
   },
   "cn-tencent-campus": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:55:09.275613+00:00",
+    "last_success_at": "2026-12-09T11:12:46.101854+00:00",
     "last_error": "",
     "last_count": 800,
     "peak_count": 800,
@@ -38,7 +38,7 @@
   "cn-sensetime": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:55:10.172456+00:00",
+    "last_success_at": "2026-12-09T11:12:47.147388+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 0,
@@ -47,7 +47,7 @@
   "edu-sysu": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:56:17.237834+00:00",
+    "last_success_at": "2026-12-09T11:13:46.778219+00:00",
     "last_error": "",
     "last_count": 25,
     "peak_count": 25,
@@ -56,7 +56,7 @@
   "gov-ncss": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:56:32.567246+00:00",
+    "last_success_at": "2026-12-09T11:14:01.693808+00:00",
     "last_error": "",
     "last_count": 178,
     "peak_count": 180,
@@ -65,7 +65,7 @@
   "gov-sasac": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:56:56.424655+00:00",
+    "last_success_at": "2026-12-09T11:14:23.342099+00:00",
     "last_error": "",
     "last_count": 28,
     "peak_count": 30,
@@ -74,7 +74,7 @@
   "gov-qyzp": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:57:26.890556+00:00",
+    "last_success_at": "2026-12-09T11:14:53.631160+00:00",
     "last_error": "",
     "last_count": 20,
     "peak_count": 21,
@@ -83,7 +83,7 @@
   "cn-iguopin": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:58:01.718443+00:00",
+    "last_success_at": "2026-12-09T11:15:26.433369+00:00",
     "last_error": "",
     "last_count": 240,
     "peak_count": 240,
@@ -92,17 +92,17 @@
   "cn-huawei-campus": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-08T10:58:07.046950+00:00",
+    "last_success_at": "2026-12-09T11:15:29.754274+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 0,
     "alert": ""
   },
   "nk-social": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "status": "active",
     "last_success_at": "2026-12-08T10:58:05.262082+00:00",
-    "last_error": "",
+    "last_error": "RuntimeError: 未安装 playwright；请运行 `pip install playwright && python -m playwright install chromium`",
     "last_count": 20,
     "peak_count": 20,
     "alert": ""
