@@ -110,7 +110,7 @@
   "nk-intern": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-06T09:30:09.421897+00:00",
+    "last_success_at": "2026-12-09T13:43:22.561929+00:00",
     "last_error": "",
     "last_count": 20,
     "peak_count": 160,
@@ -119,9 +119,9 @@
   "sxs-intern": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-06T09:30:33.948354+00:00",
+    "last_success_at": "2026-12-09T13:43:48.529953+00:00",
     "last_error": "",
-    "last_count": 149,
+    "last_count": 154,
     "peak_count": 155,
     "alert": ""
   }
