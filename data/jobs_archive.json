@@ -1,5 +1,173 @@
 [
   {
+    "dedup_key": "21c732dd2cfea5d0",
+    "source_id": "nk-social",
+    "company_name": "货拉拉",
+    "title": "产品产品运营",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/458038?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 62
+  },
+  {
+    "dedup_key": "d12b865a30550885",
+    "source_id": "nk-social",
+    "company_name": "招商银行·招银网络科技",
+    "title": "数仓开发工程师（基础数据模型方向）",
+    "location": "杭州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/99953?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "17a973023634c5ad",
+    "source_id": "nk-social",
+    "company_name": "招商银行·招银网络科技",
+    "title": "测试开发工程师",
+    "location": "杭州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/99948?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "c9eac9ee19166d0e",
+    "source_id": "nk-social",
+    "company_name": "北京脑科学与类脑研究所",
+    "title": "算法工程师",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/471805?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "145e492986c1e7f1",
+    "source_id": "nk-social",
+    "company_name": "科锐国际",
+    "title": "【华为云】大数据开发工程师",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/384955?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 64
+  },
+  {
+    "dedup_key": "b3b8cc84dcc02888",
+    "source_id": "nk-social",
+    "company_name": "招商银行·招银网络科技",
+    "title": "前端软件开发工程师",
+    "location": "杭州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/99947?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "57f8d7e74b72cf6d",
+    "source_id": "nk-social",
+    "company_name": "招商银行·招银网络科技",
+    "title": "产品经理",
+    "location": "杭州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/99949?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "55f78d998f7f40b8",
+    "source_id": "nk-social",
+    "company_name": "腾娱互动",
+    "title": "游戏技术支持专员-引擎中心-技术中心",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477388?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 20
+  },
+  {
+    "dedup_key": "598e2a677db0aef6",
+    "source_id": "nk-social",
+    "company_name": "溯美家居",
+    "title": "图像识别",
+    "location": "上海",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477395?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "dfc3a682d62a4e0c",
+    "source_id": "nk-social",
+    "company_name": "福州鼓楼闽和智能科技有限公司",
+    "title": "自动化测试",
+    "location": "福州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477394?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "8ad13677a33b5ba6",
+    "source_id": "nk-social",
+    "company_name": "图知天下",
+    "title": "售前工程师",
+    "location": "济南",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477324?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "2a7039a94bd81a75",
+    "source_id": "nk-social",
+    "company_name": "科锐国际",
+    "title": "【华为云】大数据开发工程师",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/384949?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "d9f2b09a4be05c00",
+    "source_id": "nk-social",
+    "company_name": "招商银行·招银网络科技",
+    "title": "商业智能AI算法工程师",
+    "location": "杭州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/99951?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-08T10:52:19.898045+00:00",
+    "last_seen": "2026-12-08T10:52:19.898045+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "76b0229fbd2f8746",
+    "source_id": "cn-iguopin",
+    "company_name": "中国东方电气集团有限公司",
+    "title": "2026东方电机社招-销售员（电站服务事业部热电销售）",
+    "location": "德阳",
+    "official_url": "https://www.iguopin.com/job/detail?id=192232201855699996",
+    "first_seen": "2026-11-30T08:07:19.369531+00:00",
+    "last_seen": "2026-12-09T11:10:37.225166+00:00",
+    "archived_at": "2026-12-10T14:22:17.188032+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "8d9d8823c5ecb129",
     "source_id": "nk-social",
     "company_name": "TT语音",
@@ -876,18 +1044,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "21c732dd2cfea5d0",
-    "source_id": "nk-social",
-    "company_name": "货拉拉",
-    "title": "产品产品运营",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/458038?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-24T09:47:43.230590+00:00",
-    "last_seen": "2026-11-24T09:47:43.230590+00:00",
-    "archived_at": "2026-11-26T08:08:17.249786+00:00",
-    "match_score": 62
-  },
-  {
     "dedup_key": "8da77832c09f462f",
     "source_id": "nk-social",
     "company_name": "上海科之锐人才咨询有限公司",
@@ -1020,36 +1176,12 @@
     "match_score": 10
   },
   {
-    "dedup_key": "d12b865a30550885",
-    "source_id": "nk-social",
-    "company_name": "招商银行·招银网络科技",
-    "title": "数仓开发工程师（基础数据模型方向）",
-    "location": "杭州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/99953?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-21T06:58:43.391802+00:00",
-    "last_seen": "2026-11-22T06:39:05.294765+00:00",
-    "archived_at": "2026-11-23T07:27:41.694430+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "2aa585ed1d5b544e",
     "source_id": "nk-social",
     "company_name": "北京渊澈太初智能科技有限公司",
     "title": "手部力学传感研究员",
     "location": "北京",
     "official_url": "https://www.nowcoder.com/jobs/detail/475853?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-22T06:39:05.294765+00:00",
-    "last_seen": "2026-11-22T06:39:05.294765+00:00",
-    "archived_at": "2026-11-23T07:27:41.694430+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "17a973023634c5ad",
-    "source_id": "nk-social",
-    "company_name": "招商银行·招银网络科技",
-    "title": "测试开发工程师",
-    "location": "杭州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/99948?deliverSource=1&pageSource=5001&channel=npJobTab",
     "first_seen": "2026-11-22T06:39:05.294765+00:00",
     "last_seen": "2026-11-22T06:39:05.294765+00:00",
     "archived_at": "2026-11-23T07:27:41.694430+00:00",
@@ -1246,18 +1378,6 @@
     "last_seen": "2026-11-19T07:16:59.309164+00:00",
     "archived_at": "2026-11-20T07:05:52.669146+00:00",
     "match_score": 20
-  },
-  {
-    "dedup_key": "c9eac9ee19166d0e",
-    "source_id": "nk-social",
-    "company_name": "北京脑科学与类脑研究所",
-    "title": "算法工程师",
-    "location": "北京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/471805?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-11-19T07:16:59.309164+00:00",
-    "archived_at": "2026-11-20T07:05:52.669146+00:00",
-    "match_score": 0
   },
   {
     "dedup_key": "728337009d25ff5b",
@@ -3132,18 +3252,6 @@
     "match_score": 94
   },
   {
-    "dedup_key": "145e492986c1e7f1",
-    "source_id": "nk-social",
-    "company_name": "科锐国际",
-    "title": "【华为云】大数据开发工程师",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/384955?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-21T04:39:46.127301+00:00",
-    "last_seen": "2026-10-21T04:39:46.127301+00:00",
-    "archived_at": "2026-10-22T04:37:01.400640+00:00",
-    "match_score": 64
-  },
-  {
     "dedup_key": "a0b28f0b0528bf15",
     "source_id": "nk-social",
     "company_name": "沃孚信息科技（广州）有限公司",
@@ -4536,18 +4644,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "b3b8cc84dcc02888",
-    "source_id": "nk-social",
-    "company_name": "招商银行·招银网络科技",
-    "title": "前端软件开发工程师",
-    "location": "杭州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/99947?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-11T05:40:44.840885+00:00",
-    "last_seen": "2026-10-11T05:40:44.840885+00:00",
-    "archived_at": "2026-10-12T05:50:43.035544+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "f9320ce57b818c57",
     "source_id": "nk-social",
     "company_name": "杭州汐望信息咨询有限公司",
@@ -4797,18 +4893,6 @@
     "first_seen": "2026-10-05T05:32:56.162194+00:00",
     "last_seen": "2026-10-05T05:32:56.162194+00:00",
     "archived_at": "2026-10-06T06:15:08.550795+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "57f8d7e74b72cf6d",
-    "source_id": "nk-social",
-    "company_name": "招商银行·招银网络科技",
-    "title": "产品经理",
-    "location": "杭州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/99949?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-03T05:13:15.698593+00:00",
-    "last_seen": "2026-10-03T05:13:15.698593+00:00",
-    "archived_at": "2026-10-05T05:32:56.162194+00:00",
     "match_score": 0
   },
   {

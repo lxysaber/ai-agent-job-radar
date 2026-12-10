@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T13:43:18.982062+00:00",
-  "sources_total": 2,
+  "generated_at": "2026-12-10T14:22:17.188032+00:00",
+  "sources_total": 12,
   "sources_catalog_total": 45,
   "preserve_unselected": true,
-  "jobs_raw": 174,
-  "snapshot_after_dedup": 165,
-  "eligible_after_profile": 0,
-  "duplicates_removed": 9,
-  "excluded_by_profile": 165,
+  "jobs_raw": 2409,
+  "snapshot_after_dedup": 2390,
+  "eligible_after_profile": 114,
+  "duplicates_removed": 19,
+  "excluded_by_profile": 2276,
   "store_total": 119,
-  "new_this_run": 0,
-  "gone_total": 0,
-  "archived_total": 0,
+  "new_this_run": 14,
+  "gone_total": 14,
+  "archived_total": 1376,
   "active_total": 119,
   "unhealthy": [
     {
@@ -53,25 +53,135 @@
   ],
   "sources": [
     {
-      "source_id": "nk-intern",
+      "source_id": "wd-nvidia",
+      "adapter": "workday",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:22:20.861839+00:00",
+      "last_error": "",
+      "last_count": 4,
+      "peak_count": 7,
+      "alert": ""
+    },
+    {
+      "source_id": "cn-bytedance",
+      "adapter": "bytedance",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:24:11.017309+00:00",
+      "last_error": "",
+      "last_count": 722,
+      "peak_count": 728,
+      "alert": ""
+    },
+    {
+      "source_id": "cn-tencent",
+      "adapter": "tencent",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:24:22.651720+00:00",
+      "last_error": "",
+      "last_count": 370,
+      "peak_count": 384,
+      "alert": ""
+    },
+    {
+      "source_id": "cn-tencent-campus",
+      "adapter": "tencent_campus",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:24:27.811420+00:00",
+      "last_error": "",
+      "last_count": 800,
+      "peak_count": 800,
+      "alert": ""
+    },
+    {
+      "source_id": "cn-sensetime",
+      "adapter": "beisen",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:24:29.053305+00:00",
+      "last_error": "",
+      "last_count": 0,
+      "peak_count": 0,
+      "alert": ""
+    },
+    {
+      "source_id": "edu-sysu",
+      "adapter": "uni_career",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:27:28.114278+00:00",
+      "last_error": "",
+      "last_count": 25,
+      "peak_count": 25,
+      "alert": ""
+    },
+    {
+      "source_id": "gov-ncss",
+      "adapter": "ncss",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:27:43.552031+00:00",
+      "last_error": "",
+      "last_count": 180,
+      "peak_count": 180,
+      "alert": ""
+    },
+    {
+      "source_id": "gov-sasac",
+      "adapter": "gov_notice",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:28:03.390043+00:00",
+      "last_error": "",
+      "last_count": 28,
+      "peak_count": 30,
+      "alert": ""
+    },
+    {
+      "source_id": "gov-qyzp",
+      "adapter": "gov_notice",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:28:31.327828+00:00",
+      "last_error": "",
+      "last_count": 20,
+      "peak_count": 21,
+      "alert": ""
+    },
+    {
+      "source_id": "cn-iguopin",
+      "adapter": "iguopin",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-10T14:28:59.259111+00:00",
+      "last_error": "",
+      "last_count": 240,
+      "peak_count": 240,
+      "alert": ""
+    },
+    {
+      "source_id": "nk-social",
       "adapter": "nowcoder",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-09T13:43:22.561929+00:00",
+      "last_success_at": "2026-12-10T14:29:02.117796+00:00",
       "last_error": "",
       "last_count": 20,
-      "peak_count": 160,
-      "alert": "抓取量骤降 160→20（疑似部分失效）"
+      "peak_count": 20,
+      "alert": ""
     },
     {
-      "source_id": "sxs-intern",
-      "adapter": "shixiseng",
+      "source_id": "cn-huawei-campus",
+      "adapter": "huawei",
       "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-09T13:43:48.529953+00:00",
+      "last_success_at": "2026-12-10T14:29:04.238824+00:00",
       "last_error": "",
-      "last_count": 154,
-      "peak_count": 155,
+      "last_count": 0,
+      "peak_count": 0,
       "alert": ""
     },
     {
@@ -84,18 +194,6 @@
       "source_id": "gh-gitlab",
       "adapter": "greenhouse",
       "status": "active",
-      "not_run": true
-    },
-    {
-      "source_id": "wd-nvidia",
-      "adapter": "workday",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:10:40.131849+00:00",
-      "last_error": "",
-      "last_count": 3,
-      "peak_count": 7,
-      "alert": "",
       "not_run": true
     },
     {
@@ -147,42 +245,6 @@
       "not_run": true
     },
     {
-      "source_id": "cn-bytedance",
-      "adapter": "bytedance",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:12:21.319864+00:00",
-      "last_error": "",
-      "last_count": 719,
-      "peak_count": 728,
-      "alert": "",
-      "not_run": true
-    },
-    {
-      "source_id": "cn-tencent",
-      "adapter": "tencent",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:12:39.587461+00:00",
-      "last_error": "",
-      "last_count": 378,
-      "peak_count": 384,
-      "alert": "",
-      "not_run": true
-    },
-    {
-      "source_id": "cn-tencent-campus",
-      "adapter": "tencent_campus",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:12:46.101854+00:00",
-      "last_error": "",
-      "last_count": 800,
-      "peak_count": 800,
-      "alert": "",
-      "not_run": true
-    },
-    {
       "source_id": "cn-jd",
       "adapter": "jd",
       "status": "active",
@@ -198,18 +260,6 @@
       "source_id": "cn-nio",
       "adapter": "feishu",
       "status": "active",
-      "not_run": true
-    },
-    {
-      "source_id": "cn-sensetime",
-      "adapter": "beisen",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:12:47.147388+00:00",
-      "last_error": "",
-      "last_count": 0,
-      "peak_count": 0,
-      "alert": "",
       "not_run": true
     },
     {
@@ -234,18 +284,6 @@
       "source_id": "cn-sgcc",
       "adapter": "public_notice",
       "status": "blocked",
-      "not_run": true
-    },
-    {
-      "source_id": "edu-sysu",
-      "adapter": "uni_career",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:13:46.778219+00:00",
-      "last_error": "",
-      "last_count": 25,
-      "peak_count": 25,
-      "alert": "",
       "not_run": true
     },
     {
@@ -303,68 +341,32 @@
       "not_run": true
     },
     {
-      "source_id": "gov-ncss",
-      "adapter": "ncss",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:14:01.693808+00:00",
-      "last_error": "",
-      "last_count": 178,
-      "peak_count": 180,
-      "alert": "",
-      "not_run": true
-    },
-    {
       "source_id": "gov-mohrss",
       "adapter": "mohrss",
       "status": "active",
       "not_run": true
     },
     {
-      "source_id": "gov-sasac",
-      "adapter": "gov_notice",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:14:23.342099+00:00",
-      "last_error": "",
-      "last_count": 28,
-      "peak_count": 30,
-      "alert": "",
-      "not_run": true
-    },
-    {
-      "source_id": "gov-qyzp",
-      "adapter": "gov_notice",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:14:53.631160+00:00",
-      "last_error": "",
-      "last_count": 20,
-      "peak_count": 21,
-      "alert": "",
-      "not_run": true
-    },
-    {
-      "source_id": "cn-iguopin",
-      "adapter": "iguopin",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:15:26.433369+00:00",
-      "last_error": "",
-      "last_count": 240,
-      "peak_count": 240,
-      "alert": "",
-      "not_run": true
-    },
-    {
-      "source_id": "nk-social",
+      "source_id": "nk-intern",
       "adapter": "nowcoder",
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "status": "active",
-      "last_success_at": "2026-12-08T10:58:05.262082+00:00",
-      "last_error": "RuntimeError: 未安装 playwright；请运行 `pip install playwright && python -m playwright install chromium`",
+      "last_success_at": "2026-12-09T13:43:22.561929+00:00",
+      "last_error": "",
       "last_count": 20,
-      "peak_count": 20,
+      "peak_count": 160,
+      "alert": "抓取量骤降 160→20（疑似部分失效）",
+      "not_run": true
+    },
+    {
+      "source_id": "sxs-intern",
+      "adapter": "shixiseng",
+      "consecutive_failures": 0,
+      "status": "active",
+      "last_success_at": "2026-12-09T13:43:48.529953+00:00",
+      "last_error": "",
+      "last_count": 154,
+      "peak_count": 155,
       "alert": "",
       "not_run": true
     },
@@ -378,18 +380,6 @@
       "source_id": "cn-sinopec",
       "adapter": "public_notice",
       "status": "blocked",
-      "not_run": true
-    },
-    {
-      "source_id": "cn-huawei-campus",
-      "adapter": "huawei",
-      "consecutive_failures": 0,
-      "status": "active",
-      "last_success_at": "2026-12-09T11:15:29.754274+00:00",
-      "last_error": "",
-      "last_count": 0,
-      "peak_count": 0,
-      "alert": "",
       "not_run": true
     },
     {
