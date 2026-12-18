@@ -2,7 +2,7 @@
   "wd-nvidia": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:43:38.946198+00:00",
+    "last_success_at": "2026-12-18T05:11:30.832391+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 7,
@@ -11,16 +11,16 @@
   "cn-bytedance": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:45:00.452067+00:00",
+    "last_success_at": "2026-12-18T05:12:47.034592+00:00",
     "last_error": "",
-    "last_count": 725,
+    "last_count": 724,
     "peak_count": 728,
     "alert": ""
   },
   "cn-tencent": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:45:17.079068+00:00",
+    "last_success_at": "2026-12-18T05:13:03.428631+00:00",
     "last_error": "",
     "last_count": 366,
     "peak_count": 384,
@@ -29,7 +29,7 @@
   "cn-tencent-campus": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:45:23.638529+00:00",
+    "last_success_at": "2026-12-18T05:13:10.888528+00:00",
     "last_error": "",
     "last_count": 800,
     "peak_count": 800,
@@ -38,7 +38,7 @@
   "cn-sensetime": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:45:25.435003+00:00",
+    "last_success_at": "2026-12-18T05:13:12.165352+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 0,
@@ -47,7 +47,7 @@
   "edu-sysu": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:46:22.594491+00:00",
+    "last_success_at": "2026-12-18T05:14:08.829818+00:00",
     "last_error": "",
     "last_count": 25,
     "peak_count": 25,
@@ -56,7 +56,7 @@
   "gov-ncss": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:46:34.742829+00:00",
+    "last_success_at": "2026-12-18T05:14:20.256939+00:00",
     "last_error": "",
     "last_count": 175,
     "peak_count": 180,
@@ -65,7 +65,7 @@
   "gov-sasac": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:46:54.524581+00:00",
+    "last_success_at": "2026-12-18T05:14:42.275073+00:00",
     "last_error": "",
     "last_count": 28,
     "peak_count": 30,
@@ -74,7 +74,7 @@
   "gov-qyzp": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:47:18.181979+00:00",
+    "last_success_at": "2026-12-18T05:15:06.338704+00:00",
     "last_error": "",
     "last_count": 20,
     "peak_count": 21,
@@ -83,7 +83,7 @@
   "cn-iguopin": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:47:47.477369+00:00",
+    "last_success_at": "2026-12-18T05:15:35.439571+00:00",
     "last_error": "",
     "last_count": 240,
     "peak_count": 240,
@@ -92,7 +92,7 @@
   "cn-huawei-campus": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:47:52.927176+00:00",
+    "last_success_at": "2026-12-18T05:15:40.824922+00:00",
     "last_error": "",
     "last_count": 0,
     "peak_count": 0,
@@ -101,7 +101,7 @@
   "nk-social": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-17T05:47:50.918542+00:00",
+    "last_success_at": "2026-12-18T05:15:38.702618+00:00",
     "last_error": "",
     "last_count": 20,
     "peak_count": 20,

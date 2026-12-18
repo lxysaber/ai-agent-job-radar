@@ -1,5 +1,65 @@
 [
   {
+    "dedup_key": "c83098cd9958f108",
+    "source_id": "nk-social",
+    "company_name": "志源",
+    "title": "电源工程师",
+    "location": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/367326?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-17T05:43:35.984251+00:00",
+    "last_seen": "2026-12-17T05:43:35.984251+00:00",
+    "archived_at": "2026-12-18T05:11:27.508518+00:00",
+    "match_score": 10
+  },
+  {
+    "dedup_key": "21c732dd2cfea5d0",
+    "source_id": "nk-social",
+    "company_name": "货拉拉",
+    "title": "产品产品运营",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/458038?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-17T05:43:35.984251+00:00",
+    "last_seen": "2026-12-17T05:43:35.984251+00:00",
+    "archived_at": "2026-12-18T05:11:27.508518+00:00",
+    "match_score": 62
+  },
+  {
+    "dedup_key": "cb0d97ce72c886b7",
+    "source_id": "nk-social",
+    "company_name": "吉林省天麒信息工程有限公司",
+    "title": "运维工程师",
+    "location": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/402054?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-17T05:43:35.984251+00:00",
+    "last_seen": "2026-12-17T05:43:35.984251+00:00",
+    "archived_at": "2026-12-18T05:11:27.508518+00:00",
+    "match_score": 10
+  },
+  {
+    "dedup_key": "2e2a199efef2bca3",
+    "source_id": "nk-social",
+    "company_name": "万宝盛华",
+    "title": "python开发",
+    "location": "上海",
+    "official_url": "https://www.nowcoder.com/jobs/detail/439727?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-17T05:43:35.984251+00:00",
+    "last_seen": "2026-12-17T05:43:35.984251+00:00",
+    "archived_at": "2026-12-18T05:11:27.508518+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "9b977b325f124ed3",
+    "source_id": "nk-social",
+    "company_name": "杭州华为企业通信技术有限公司",
+    "title": "后端开发工程师（开发 AI方向）-无经验要求",
+    "location": "上海",
+    "official_url": "https://www.nowcoder.com/jobs/detail/393437?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-17T05:43:35.984251+00:00",
+    "last_seen": "2026-12-17T05:43:35.984251+00:00",
+    "archived_at": "2026-12-18T05:11:27.508518+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "6de5911e8e8cb8f6",
     "source_id": "nk-social",
     "company_name": "元戎启行",
@@ -732,18 +792,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "c83098cd9958f108",
-    "source_id": "nk-social",
-    "company_name": "志源",
-    "title": "电源工程师",
-    "location": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/367326?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-10T14:22:17.188032+00:00",
-    "last_seen": "2026-12-10T14:22:17.188032+00:00",
-    "archived_at": "2026-12-11T14:57:19.532260+00:00",
-    "match_score": 10
-  },
-  {
     "dedup_key": "956cb4ed84e07985",
     "source_id": "cn-iguopin",
     "company_name": "雄安电子口岸有限公司",
@@ -886,18 +934,6 @@
     "last_seen": "2026-12-10T14:22:17.188032+00:00",
     "archived_at": "2026-12-11T14:57:19.532260+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "21c732dd2cfea5d0",
-    "source_id": "nk-social",
-    "company_name": "货拉拉",
-    "title": "产品产品运营",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/458038?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-08T10:52:19.898045+00:00",
-    "last_seen": "2026-12-08T10:52:19.898045+00:00",
-    "archived_at": "2026-12-10T14:22:17.188032+00:00",
-    "match_score": 62
   },
   {
     "dedup_key": "17a973023634c5ad",
@@ -1870,18 +1906,6 @@
     "last_seen": "2026-11-23T07:27:41.694430+00:00",
     "archived_at": "2026-11-24T09:47:43.230590+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "cb0d97ce72c886b7",
-    "source_id": "nk-social",
-    "company_name": "吉林省天麒信息工程有限公司",
-    "title": "运维工程师",
-    "location": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/402054?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-22T06:39:05.294765+00:00",
-    "last_seen": "2026-11-22T06:39:05.294765+00:00",
-    "archived_at": "2026-11-23T07:27:41.694430+00:00",
-    "match_score": 10
   },
   {
     "dedup_key": "2aa585ed1d5b544e",
@@ -5431,18 +5455,6 @@
     "location": "上海-静安区",
     "official_url": "https://www.iguopin.com/job/detail?id=194290906818415771",
     "first_seen": "2026-09-30T05:27:46.980162+00:00",
-    "last_seen": "2026-10-08T05:56:58.629133+00:00",
-    "archived_at": "2026-10-09T06:03:07.429728+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "2e2a199efef2bca3",
-    "source_id": "nk-social",
-    "company_name": "万宝盛华",
-    "title": "python开发",
-    "location": "上海",
-    "official_url": "https://www.nowcoder.com/jobs/detail/439727?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-08T05:56:58.629133+00:00",
     "last_seen": "2026-10-08T05:56:58.629133+00:00",
     "archived_at": "2026-10-09T06:03:07.429728+00:00",
     "match_score": 0
