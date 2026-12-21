@@ -37,7 +37,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-19T05:00:43.919418+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "id": "2076597548277219328"
@@ -400,6 +400,86 @@
     }
   },
   {
+    "job_id": "nk-social:e48342695f69152e",
+    "dedup_key": "e48342695f69152e",
+    "source_id": "nk-social",
+    "company_name": "深圳市乐有家控股集团有限公司",
+    "title": "Agent 产品经理（记忆系统方向）",
+    "location": "深圳",
+    "org_type": "aggregator",
+    "industry": "其他",
+    "job_type": "unknown",
+    "publish_time": "",
+    "deadline": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476643?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "backup_url": "",
+    "salary": "12-15K·12薪",
+    "employment_type": "FULL_TIME",
+    "identifier": "",
+    "jd_text": "Agent 产品经理（记忆系统方向） 12-15K·12薪 深圳 1-3年 本科 策略 后台产品 产品规划 深圳市乐有家控股集团有限公司 未知 500-999人",
+    "tags": [
+      "行业:其他",
+      "产品",
+      "策略产品",
+      "city_match",
+      "缺截止"
+    ],
+    "match_score": 50,
+    "source_confidence": 50,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-21T05:27:00.178466+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "nowcoder",
+      "id": "476643",
+      "salary": "12-15K·12薪",
+      "employmentType": "FULL_TIME",
+      "crawl_mode": "ssr"
+    }
+  },
+  {
+    "job_id": "nk-social:7565416c36b3f606",
+    "dedup_key": "7565416c36b3f606",
+    "source_id": "nk-social",
+    "company_name": "北京外企德科人力资源服务上海有限公司",
+    "title": "C++开发工程师",
+    "location": "深圳",
+    "org_type": "aggregator",
+    "industry": "其他",
+    "job_type": "unknown",
+    "publish_time": "",
+    "deadline": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/411691?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "backup_url": "",
+    "salary": "15-30K·14薪",
+    "employment_type": "FULL_TIME",
+    "identifier": "",
+    "jd_text": "C++开发工程师 15-30K·14薪 深圳 1-3年 本科 C++ 北京外企德科人力资源服务上海有限公司 企业服务 1000-9999人 环境不错",
+    "tags": [
+      "行业:其他",
+      "city_match",
+      "缺截止"
+    ],
+    "match_score": 20,
+    "source_confidence": 50,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-21T05:27:00.178466+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "nowcoder",
+      "id": "411691",
+      "salary": "15-30K·14薪",
+      "employmentType": "FULL_TIME",
+      "crawl_mode": "ssr"
+    }
+  },
+  {
     "job_id": "cn-bytedance:0fd60163e26533f0",
     "dedup_key": "0fd60163e26533f0",
     "source_id": "cn-bytedance",
@@ -437,7 +517,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-24T04:30:20.277172+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "id": "7699748596556302597"
@@ -481,7 +561,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-01T05:02:48.267310+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "id": "7580285702679267589"
@@ -518,7 +598,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -559,7 +639,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -600,7 +680,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T21:35:54.678382+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -640,7 +720,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -680,7 +760,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -720,7 +800,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -760,7 +840,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -800,7 +880,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -840,7 +920,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -880,7 +960,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -920,7 +1000,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -960,7 +1040,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1000,7 +1080,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1040,7 +1120,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1081,7 +1161,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1121,7 +1201,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1161,7 +1241,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1201,7 +1281,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1241,7 +1321,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1282,7 +1362,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1323,7 +1403,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1364,7 +1444,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1407,7 +1487,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1448,7 +1528,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1488,7 +1568,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1528,7 +1608,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1568,7 +1648,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1608,7 +1688,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1649,7 +1729,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1690,7 +1770,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1730,7 +1810,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1770,7 +1850,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1810,7 +1890,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1850,7 +1930,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T21:35:54.678382+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1890,7 +1970,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-27T04:57:38.608135+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1930,7 +2010,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -1970,7 +2050,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-27T04:57:38.608135+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2010,7 +2090,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2050,7 +2130,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2090,7 +2170,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2130,7 +2210,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2170,7 +2250,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2210,7 +2290,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T21:35:54.678382+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2250,7 +2330,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2290,7 +2370,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2330,7 +2410,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2370,7 +2450,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2410,7 +2490,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2450,7 +2530,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2490,7 +2570,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2530,7 +2610,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2570,7 +2650,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2610,7 +2690,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-14T13:56:28.838231+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2651,7 +2731,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2692,7 +2772,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2732,7 +2812,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2772,7 +2852,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2813,7 +2893,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2854,7 +2934,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2894,7 +2974,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2936,7 +3016,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -2977,7 +3057,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-09-24T04:43:51.075596+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3017,7 +3097,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3059,7 +3139,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3100,7 +3180,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3141,7 +3221,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3182,7 +3262,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3222,7 +3302,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3263,7 +3343,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-20T07:05:52.669146+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3305,7 +3385,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-14T13:56:28.838231+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3345,7 +3425,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3385,7 +3465,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3425,7 +3505,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3468,7 +3548,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3508,7 +3588,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-14T04:47:45.585743+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3548,7 +3628,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3589,7 +3669,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-01T05:56:13.600090+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3630,7 +3710,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-14T13:56:28.838231+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3670,7 +3750,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-14T13:56:28.838231+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3710,7 +3790,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-11T06:05:41.561663+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3718,46 +3798,6 @@
       "recruitment_type": "社会招聘",
       "nature": "社招",
       "category": "技术支持工程师",
-      "needs_ai": false
-    }
-  },
-  {
-    "job_id": "cn-iguopin:7b91c28db1b761df",
-    "dedup_key": "7b91c28db1b761df",
-    "source_id": "cn-iguopin",
-    "company_name": "中国东方电气集团有限公司",
-    "title": "销售工程师（海外销售）",
-    "location": "成都",
-    "org_type": "aggregator",
-    "industry": "其他",
-    "job_type": "unknown",
-    "publish_time": "2026-09-23",
-    "deadline": "2026-12-20",
-    "official_url": "https://www.iguopin.com/job/detail?id=191358017818594170",
-    "backup_url": "",
-    "salary": "10000-20000元/月",
-    "employment_type": "",
-    "identifier": "",
-    "jd_text": "社会招聘 · 社招 · 火电设备_销售工程师 · 本科 · 1-3年 · 10000-20000元/月",
-    "tags": [
-      "行业:其他",
-      "央国企",
-      "city_mismatch"
-    ],
-    "match_score": 0,
-    "source_confidence": 50,
-    "risk_flags": [],
-    "status": "new",
-    "seen_count": 1,
-    "first_seen": "2026-11-01T05:56:13.600090+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
-    "gone": false,
-    "extra": {
-      "platform": "iguopin",
-      "salary": "10000-20000元/月",
-      "recruitment_type": "社会招聘",
-      "nature": "社招",
-      "category": "火电设备_销售工程师",
       "needs_ai": false
     }
   },
@@ -3790,7 +3830,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-02T21:35:54.678382+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3830,7 +3870,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3871,7 +3911,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3911,7 +3951,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3952,7 +3992,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -3992,7 +4032,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4034,7 +4074,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4074,7 +4114,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-18T07:19:40.857090+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4115,7 +4155,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4157,7 +4197,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-21T04:39:46.127301+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4198,7 +4238,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4239,7 +4279,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4280,7 +4320,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4321,7 +4361,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-11-19T07:16:59.309164+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4361,7 +4401,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-13T13:17:47.342139+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "iguopin",
@@ -4370,6 +4410,46 @@
       "nature": "社招",
       "category": "不限职位",
       "needs_ai": false
+    }
+  },
+  {
+    "job_id": "nk-social:46b05bb96c5d0fec",
+    "dedup_key": "46b05bb96c5d0fec",
+    "source_id": "nk-social",
+    "company_name": "图知天下",
+    "title": "销售经理（能源电力方向）",
+    "location": "西安",
+    "org_type": "aggregator",
+    "industry": "能源/电力/石化",
+    "job_type": "unknown",
+    "publish_time": "",
+    "deadline": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/377436?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "backup_url": "",
+    "salary": "6-15K·12薪",
+    "employment_type": "FULL_TIME",
+    "identifier": "",
+    "jd_text": "销售经理（能源电力方向） 6-15K·12薪 西安 3-5年 本科 无人机巡检 能源电力 人工智能 图知天下 企业服务 20-99人",
+    "tags": [
+      "行业:能源/电力/石化",
+      "硬科技",
+      "city_mismatch",
+      "缺截止"
+    ],
+    "match_score": 0,
+    "source_confidence": 50,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-21T05:27:00.178466+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "nowcoder",
+      "id": "377436",
+      "salary": "6-15K·12薪",
+      "employmentType": "FULL_TIME",
+      "crawl_mode": "ssr"
     }
   },
   {
@@ -4402,7 +4482,7 @@
     "status": "new",
     "seen_count": 1,
     "first_seen": "2026-12-17T05:43:35.984251+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "nowcoder",
@@ -4413,102 +4493,63 @@
     }
   },
   {
-    "job_id": "nk-social:7c40d2d9e4d9472f",
-    "dedup_key": "7c40d2d9e4d9472f",
+    "job_id": "nk-social:c980e31029b33d5f",
+    "dedup_key": "c980e31029b33d5f",
     "source_id": "nk-social",
-    "company_name": "上海科之锐人才咨询有限公司",
-    "title": "前端工程师（线上面试）",
-    "location": "南京",
-    "org_type": "aggregator",
-    "industry": "咨询/专业服务",
-    "job_type": "unknown",
-    "publish_time": "",
-    "deadline": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/310684?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "backup_url": "",
-    "salary": "11-40K·14薪",
-    "employment_type": "FULL_TIME",
-    "identifier": "",
-    "jd_text": "前端工程师（线上面试） 11-40K·14薪 南京 3-5年 本科 前端开发 前端 React 上海科之锐人才咨询有限公司 未知 1000-9999人",
-    "tags": [
-      "行业:咨询/专业服务",
-      "React",
-      "city_mismatch",
-      "缺截止"
-    ],
-    "match_score": 0,
-    "source_confidence": 50,
-    "risk_flags": [],
-    "status": "new",
-    "seen_count": 1,
-    "first_seen": "2026-12-20T04:51:55.136530+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
-    "gone": false,
-    "extra": {
-      "platform": "nowcoder",
-      "id": "310684",
-      "salary": "11-40K·14薪",
-      "employmentType": "FULL_TIME",
-      "crawl_mode": "ssr"
-    }
-  },
-  {
-    "job_id": "nk-social:225244488807a19f",
-    "dedup_key": "225244488807a19f",
-    "source_id": "nk-social",
-    "company_name": "广东链家房地产经纪有限公司广州美好居分店",
-    "title": "营销主管",
-    "location": "广州",
-    "org_type": "aggregator",
-    "industry": "房地产/建筑/工程",
-    "job_type": "unknown",
-    "publish_time": "",
-    "deadline": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/369862?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "backup_url": "",
-    "salary": "8-18K·12薪",
-    "employment_type": "FULL_TIME",
-    "identifier": "",
-    "jd_text": "营销主管 8-18K·12薪 广州 3-5年 专科 房地产 市场开发 问题解决能力 广东链家房地产经纪有限公司广州美好居分店 房地产 暂无",
-    "tags": [
-      "行业:房地产/建筑/工程",
-      "city_mismatch",
-      "缺截止"
-    ],
-    "match_score": 0,
-    "source_confidence": 50,
-    "risk_flags": [],
-    "status": "new",
-    "seen_count": 1,
-    "first_seen": "2026-12-20T04:51:55.136530+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
-    "gone": false,
-    "extra": {
-      "platform": "nowcoder",
-      "id": "369862",
-      "salary": "8-18K·12薪",
-      "employmentType": "FULL_TIME",
-      "crawl_mode": "ssr"
-    }
-  },
-  {
-    "job_id": "nk-social:3a6aae8970c029c9",
-    "dedup_key": "3a6aae8970c029c9",
-    "source_id": "nk-social",
-    "company_name": "天宸",
-    "title": "经理助理",
-    "location": "西安",
+    "company_name": "深圳市乐有家控股集团有限公司",
+    "title": "数智化财务岗（会计方向）",
+    "location": "深圳",
     "org_type": "aggregator",
     "industry": "其他",
     "job_type": "unknown",
     "publish_time": "",
     "deadline": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/319130?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476642?deliverSource=1&pageSource=5001&channel=npJobTab",
     "backup_url": "",
-    "salary": "10-15K·14薪",
+    "salary": "9-16K·12薪",
     "employment_type": "FULL_TIME",
     "identifier": "",
-    "jd_text": "经理助理 10-15K·14薪 西安 1-3年 医疗健康 经理助理 接待事务 天宸 医疗健康 暂无",
+    "jd_text": "数智化财务岗（会计方向） 9-16K·12薪 深圳 1-3年 本科 资产管理 固定资产会计 国际会计 深圳市乐有家控股集团有限公司 未知 500-999人",
+    "tags": [
+      "行业:其他",
+      "city_match",
+      "非目标岗",
+      "缺截止"
+    ],
+    "match_score": 0,
+    "source_confidence": 50,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-21T05:27:00.178466+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "nowcoder",
+      "id": "476642",
+      "salary": "9-16K·12薪",
+      "employmentType": "FULL_TIME",
+      "crawl_mode": "ssr"
+    }
+  },
+  {
+    "job_id": "nk-social:bf9fc21893acac9e",
+    "dedup_key": "bf9fc21893acac9e",
+    "source_id": "nk-social",
+    "company_name": "图知天下",
+    "title": "项目交付工程师",
+    "location": "济南",
+    "org_type": "aggregator",
+    "industry": "其他",
+    "job_type": "unknown",
+    "publish_time": "",
+    "deadline": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/445223?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "backup_url": "",
+    "salary": "10-15K·12薪",
+    "employment_type": "FULL_TIME",
+    "identifier": "",
+    "jd_text": "项目交付工程师 10-15K·12薪 济南 1-3年 专科 人工智能 无人机巡检 新能源 图知天下 企业服务 20-99人",
     "tags": [
       "行业:其他",
       "city_mismatch",
@@ -4519,38 +4560,80 @@
     "risk_flags": [],
     "status": "new",
     "seen_count": 1,
-    "first_seen": "2026-12-20T04:51:55.136530+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "first_seen": "2026-12-21T05:27:00.178466+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "nowcoder",
-      "id": "319130",
-      "salary": "10-15K·14薪",
+      "id": "445223",
+      "salary": "10-15K·12薪",
       "employmentType": "FULL_TIME",
       "crawl_mode": "ssr"
     }
   },
   {
-    "job_id": "nk-social:d409593815d25a06",
-    "dedup_key": "d409593815d25a06",
+    "job_id": "nk-social:e71c9cf39f079ef8",
+    "dedup_key": "e71c9cf39f079ef8",
     "source_id": "nk-social",
-    "company_name": "纳芯微电子",
-    "title": "产品应用工程师",
-    "location": "苏州",
+    "company_name": "沃孚信息科技（广州）有限公司",
+    "title": "AI native 全栈工程师",
+    "location": "北京",
     "org_type": "aggregator",
     "industry": "其他",
     "job_type": "unknown",
     "publish_time": "",
     "deadline": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/451834?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477503?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "backup_url": "",
+    "salary": "30-60K·15薪",
+    "employment_type": "FULL_TIME",
+    "identifier": "",
+    "jd_text": "AI native 全栈工程师 30-60K·15薪 北京 3-5年 本科 Java 数据库 Python 沃孚信息科技（广州）有限公司 互联网综合 20-99人",
+    "tags": [
+      "行业:其他",
+      "Python",
+      "Java",
+      "city_mismatch",
+      "缺截止"
+    ],
+    "match_score": 0,
+    "source_confidence": 50,
+    "risk_flags": [],
+    "status": "new",
+    "seen_count": 1,
+    "first_seen": "2026-12-21T05:27:00.178466+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
+    "gone": false,
+    "extra": {
+      "platform": "nowcoder",
+      "id": "477503",
+      "salary": "30-60K·15薪",
+      "employmentType": "FULL_TIME",
+      "crawl_mode": "ssr"
+    }
+  },
+  {
+    "job_id": "nk-social:d56e31af163c553c",
+    "dedup_key": "d56e31af163c553c",
+    "source_id": "nk-social",
+    "company_name": "陕西极兔海风供应链有限公司",
+    "title": "全栈开发工程师",
+    "location": "上海",
+    "org_type": "aggregator",
+    "industry": "物流/交通",
+    "job_type": "unknown",
+    "publish_time": "",
+    "deadline": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477935?deliverSource=1&pageSource=5001&channel=npJobTab",
     "backup_url": "",
     "salary": "薪资面议",
     "employment_type": "FULL_TIME",
     "identifier": "",
-    "jd_text": "产品应用工程师 薪资面议 苏州 1-3年 硕士 模拟电路 嵌入式开发 C\\Labview 纳芯微电子 硬件 100-499人 领导nice 双休",
+    "jd_text": "全栈开发工程师 薪资面议 上海 3-5年 本科 Java vue 供应链物流 陕西极兔海风供应链有限公司 物流运输 1000-9999人",
     "tags": [
-      "行业:其他",
-      "产品",
+      "行业:物流/交通",
+      "Java",
+      "Vue",
       "city_mismatch",
       "缺截止"
     ],
@@ -4559,38 +4642,39 @@
     "risk_flags": [],
     "status": "new",
     "seen_count": 1,
-    "first_seen": "2026-12-20T04:51:55.136530+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "first_seen": "2026-12-21T05:27:00.178466+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "nowcoder",
-      "id": "451834",
+      "id": "477935",
       "salary": "薪资面议",
       "employmentType": "FULL_TIME",
       "crawl_mode": "ssr"
     }
   },
   {
-    "job_id": "nk-social:3ecfb99a583b6c35",
-    "dedup_key": "3ecfb99a583b6c35",
+    "job_id": "nk-social:8ad13677a33b5ba6",
+    "dedup_key": "8ad13677a33b5ba6",
     "source_id": "nk-social",
-    "company_name": "广东链家房地产经纪有限公司广州美好居分店",
-    "title": "销售经理",
-    "location": "广州",
+    "company_name": "图知天下",
+    "title": "售前工程师",
+    "location": "济南",
     "org_type": "aggregator",
-    "industry": "房地产/建筑/工程",
+    "industry": "其他",
     "job_type": "unknown",
     "publish_time": "",
     "deadline": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/369861?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477324?deliverSource=1&pageSource=5001&channel=npJobTab",
     "backup_url": "",
-    "salary": "5-15K·12薪",
+    "salary": "8-12K·12薪",
     "employment_type": "FULL_TIME",
     "identifier": "",
-    "jd_text": "销售经理 5-15K·12薪 广州 1-3年 专科 门店运营 销售常识 营销策划 广东链家房地产经纪有限公司广州美好居分店 房地产 暂无",
+    "jd_text": "售前工程师 8-12K·12薪 济南 1-3年 本科 人工智能 能源电力 无人机巡检 图知天下 企业服务 20-99人",
     "tags": [
-      "行业:房地产/建筑/工程",
+      "行业:其他",
       "city_mismatch",
+      "非目标岗",
       "缺截止"
     ],
     "match_score": 0,
@@ -4598,13 +4682,13 @@
     "risk_flags": [],
     "status": "new",
     "seen_count": 1,
-    "first_seen": "2026-12-20T04:51:55.136530+00:00",
-    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "first_seen": "2026-12-21T05:27:00.178466+00:00",
+    "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "gone": false,
     "extra": {
       "platform": "nowcoder",
-      "id": "369861",
-      "salary": "5-15K·12薪",
+      "id": "477324",
+      "salary": "8-12K·12薪",
       "employmentType": "FULL_TIME",
       "crawl_mode": "ssr"
     }

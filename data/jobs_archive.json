@@ -1,5 +1,77 @@
 [
   {
+    "dedup_key": "3a6aae8970c029c9",
+    "source_id": "nk-social",
+    "company_name": "天宸",
+    "title": "经理助理",
+    "location": "西安",
+    "official_url": "https://www.nowcoder.com/jobs/detail/319130?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "archived_at": "2026-12-21T05:27:00.178466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "7c40d2d9e4d9472f",
+    "source_id": "nk-social",
+    "company_name": "上海科之锐人才咨询有限公司",
+    "title": "前端工程师（线上面试）",
+    "location": "南京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/310684?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "archived_at": "2026-12-21T05:27:00.178466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "3ecfb99a583b6c35",
+    "source_id": "nk-social",
+    "company_name": "广东链家房地产经纪有限公司广州美好居分店",
+    "title": "销售经理",
+    "location": "广州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/369861?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "archived_at": "2026-12-21T05:27:00.178466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "225244488807a19f",
+    "source_id": "nk-social",
+    "company_name": "广东链家房地产经纪有限公司广州美好居分店",
+    "title": "营销主管",
+    "location": "广州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/369862?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "archived_at": "2026-12-21T05:27:00.178466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "7b91c28db1b761df",
+    "source_id": "cn-iguopin",
+    "company_name": "中国东方电气集团有限公司",
+    "title": "销售工程师（海外销售）",
+    "location": "成都",
+    "official_url": "https://www.iguopin.com/job/detail?id=191358017818594170",
+    "first_seen": "2026-11-01T05:56:13.600090+00:00",
+    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "archived_at": "2026-12-21T05:27:00.178466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "d409593815d25a06",
+    "source_id": "nk-social",
+    "company_name": "纳芯微电子",
+    "title": "产品应用工程师",
+    "location": "苏州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/451834?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-20T04:51:55.136530+00:00",
+    "last_seen": "2026-12-20T04:51:55.136530+00:00",
+    "archived_at": "2026-12-21T05:27:00.178466+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "59a9df6aff9a0efa",
     "source_id": "nk-social",
     "company_name": "京鑫工程",
@@ -630,18 +702,6 @@
     "title": "房产置业顾问+无责底薪+月休6天+高分成",
     "location": "深圳",
     "official_url": "https://www.nowcoder.com/jobs/detail/339205?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-12T14:43:28.097583+00:00",
-    "last_seen": "2026-12-12T14:43:28.097583+00:00",
-    "archived_at": "2026-12-13T13:17:47.342139+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "3a6aae8970c029c9",
-    "source_id": "nk-social",
-    "company_name": "天宸",
-    "title": "经理助理",
-    "location": "西安",
-    "official_url": "https://www.nowcoder.com/jobs/detail/319130?deliverSource=1&pageSource=5001&channel=npJobTab",
     "first_seen": "2026-12-12T14:43:28.097583+00:00",
     "last_seen": "2026-12-12T14:43:28.097583+00:00",
     "archived_at": "2026-12-13T13:17:47.342139+00:00",
@@ -1714,18 +1774,6 @@
     "last_seen": "2026-11-27T08:18:19.056401+00:00",
     "archived_at": "2026-11-28T07:39:41.575305+00:00",
     "match_score": 10
-  },
-  {
-    "dedup_key": "7c40d2d9e4d9472f",
-    "source_id": "nk-social",
-    "company_name": "上海科之锐人才咨询有限公司",
-    "title": "前端工程师（线上面试）",
-    "location": "南京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/310684?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-24T09:47:43.230590+00:00",
-    "last_seen": "2026-11-26T08:08:17.249786+00:00",
-    "archived_at": "2026-11-27T08:18:19.056401+00:00",
-    "match_score": 0
   },
   {
     "dedup_key": "ae102ede36796683",
@@ -3258,18 +3306,6 @@
     "title": "电商运营",
     "location": "广州",
     "official_url": "https://www.nowcoder.com/jobs/detail/468604?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-01T05:56:13.600090+00:00",
-    "last_seen": "2026-11-01T05:56:13.600090+00:00",
-    "archived_at": "2026-11-02T05:55:49.197974+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "3ecfb99a583b6c35",
-    "source_id": "nk-social",
-    "company_name": "广东链家房地产经纪有限公司广州美好居分店",
-    "title": "销售经理",
-    "location": "广州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/369861?deliverSource=1&pageSource=5001&channel=npJobTab",
     "first_seen": "2026-11-01T05:56:13.600090+00:00",
     "last_seen": "2026-11-01T05:56:13.600090+00:00",
     "archived_at": "2026-11-02T05:55:49.197974+00:00",
@@ -5541,18 +5577,6 @@
     "first_seen": "2026-10-06T06:15:08.550795+00:00",
     "last_seen": "2026-10-06T06:15:08.550795+00:00",
     "archived_at": "2026-10-07T05:53:02.947025+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "225244488807a19f",
-    "source_id": "nk-social",
-    "company_name": "广东链家房地产经纪有限公司广州美好居分店",
-    "title": "营销主管",
-    "location": "广州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/369862?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-05T05:32:56.162194+00:00",
-    "last_seen": "2026-10-05T05:32:56.162194+00:00",
-    "archived_at": "2026-10-06T06:15:08.550795+00:00",
     "match_score": 0
   },
   {
