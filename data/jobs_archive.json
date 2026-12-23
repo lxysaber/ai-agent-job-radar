@@ -1,5 +1,125 @@
 [
   {
+    "dedup_key": "278ede46a2151f46",
+    "source_id": "nk-social",
+    "company_name": "杭州华为企业通信技术有限公司",
+    "title": "后端开发",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/300191?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "cb0d97ce72c886b7",
+    "source_id": "nk-social",
+    "company_name": "吉林省天麒信息工程有限公司",
+    "title": "运维工程师",
+    "location": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/402054?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 10
+  },
+  {
+    "dedup_key": "c9eac9ee19166d0e",
+    "source_id": "nk-social",
+    "company_name": "北京脑科学与类脑研究所",
+    "title": "算法工程师",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/471805?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "f35f19c8bfe6e9e0",
+    "source_id": "nk-social",
+    "company_name": "深圳市乐有家房产交易有限公司",
+    "title": "人事专员五险一金7K+绩效",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/233714?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 20
+  },
+  {
+    "dedup_key": "035460d7b985a729",
+    "source_id": "nk-social",
+    "company_name": "上海科之锐人才咨询有限公司",
+    "title": "软件测试工程师（线上面试）",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/310682?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "fb287c840bc33bba",
+    "source_id": "nk-social",
+    "company_name": "上海科之锐人才咨询有限公司",
+    "title": "软件测试工程师（线上面试）",
+    "location": "杭州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/310683?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "75824c368bdd7eb0",
+    "source_id": "nk-social",
+    "company_name": "河北铁运人力资源服务集团有限公司",
+    "title": "乘务员",
+    "location": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/405365?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 10
+  },
+  {
+    "dedup_key": "b3d3fd883c7f561b",
+    "source_id": "nk-social",
+    "company_name": "武汉德佳信息咨询有限公司",
+    "title": "下单员",
+    "location": "武汉",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477957?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "42ebe9b0d323c860",
+    "source_id": "nk-social",
+    "company_name": "华为软件技术有限公司",
+    "title": "AI算法工程师",
+    "location": "杭州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/378017?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "915b34117cabf759",
+    "source_id": "nk-social",
+    "company_name": "武汉联一合立技术有限公司",
+    "title": "嵌入式软件工程师（光电方向）",
+    "location": "武汉",
+    "official_url": "https://www.nowcoder.com/jobs/detail/477953?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-22T06:38:13.018999+00:00",
+    "last_seen": "2026-12-22T06:38:13.018999+00:00",
+    "archived_at": "2026-12-23T05:52:54.999466+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "e48342695f69152e",
     "source_id": "nk-social",
     "company_name": "深圳市乐有家控股集团有限公司",
@@ -228,18 +348,6 @@
     "match_score": 20
   },
   {
-    "dedup_key": "278ede46a2151f46",
-    "source_id": "nk-social",
-    "company_name": "杭州华为企业通信技术有限公司",
-    "title": "后端开发",
-    "location": "北京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/300191?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-17T05:43:35.984251+00:00",
-    "last_seen": "2026-12-18T05:11:27.508518+00:00",
-    "archived_at": "2026-12-20T04:51:55.136530+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "4c3a63c304978b5a",
     "source_id": "nk-social",
     "company_name": "腾娱互动",
@@ -298,18 +406,6 @@
     "last_seen": "2026-12-17T05:43:35.984251+00:00",
     "archived_at": "2026-12-18T05:11:27.508518+00:00",
     "match_score": 62
-  },
-  {
-    "dedup_key": "cb0d97ce72c886b7",
-    "source_id": "nk-social",
-    "company_name": "吉林省天麒信息工程有限公司",
-    "title": "运维工程师",
-    "location": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/402054?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-17T05:43:35.984251+00:00",
-    "last_seen": "2026-12-17T05:43:35.984251+00:00",
-    "archived_at": "2026-12-18T05:11:27.508518+00:00",
-    "match_score": 10
   },
   {
     "dedup_key": "2e2a199efef2bca3",
@@ -888,18 +984,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "c9eac9ee19166d0e",
-    "source_id": "nk-social",
-    "company_name": "北京脑科学与类脑研究所",
-    "title": "算法工程师",
-    "location": "北京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/471805?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-11T14:57:19.532260+00:00",
-    "last_seen": "2026-12-11T14:57:19.532260+00:00",
-    "archived_at": "2026-12-12T14:43:28.097583+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "fdb867cd6fb821de",
     "source_id": "nk-social",
     "company_name": "北京外企德科人力资源服务上海有限公司",
@@ -1258,18 +1342,6 @@
     "last_seen": "2026-12-05T07:36:40.553761+00:00",
     "archived_at": "2026-12-08T10:52:19.898045+00:00",
     "match_score": 40
-  },
-  {
-    "dedup_key": "f35f19c8bfe6e9e0",
-    "source_id": "nk-social",
-    "company_name": "深圳市乐有家房产交易有限公司",
-    "title": "人事专员五险一金7K+绩效",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/233714?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-05T07:36:40.553761+00:00",
-    "last_seen": "2026-12-05T07:36:40.553761+00:00",
-    "archived_at": "2026-12-08T10:52:19.898045+00:00",
-    "match_score": 20
   },
   {
     "dedup_key": "e15d6273f6273d68",
@@ -1692,18 +1764,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "035460d7b985a729",
-    "source_id": "nk-social",
-    "company_name": "上海科之锐人才咨询有限公司",
-    "title": "软件测试工程师（线上面试）",
-    "location": "北京",
-    "official_url": "https://www.nowcoder.com/jobs/detail/310682?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-29T07:16:46.689416+00:00",
-    "last_seen": "2026-11-29T07:16:46.689416+00:00",
-    "archived_at": "2026-11-30T08:07:19.369531+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "55e23511e927c98a",
     "source_id": "cn-iguopin",
     "company_name": "中国数联物流信息有限公司",
@@ -1894,18 +1954,6 @@
     "last_seen": "2026-11-24T09:47:43.230590+00:00",
     "archived_at": "2026-11-26T08:08:17.249786+00:00",
     "match_score": 110
-  },
-  {
-    "dedup_key": "fb287c840bc33bba",
-    "source_id": "nk-social",
-    "company_name": "上海科之锐人才咨询有限公司",
-    "title": "软件测试工程师（线上面试）",
-    "location": "杭州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/310683?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-24T09:47:43.230590+00:00",
-    "last_seen": "2026-11-24T09:47:43.230590+00:00",
-    "archived_at": "2026-11-26T08:08:17.249786+00:00",
-    "match_score": 0
   },
   {
     "dedup_key": "d7c7d7698a6978e2",
@@ -3178,18 +3226,6 @@
     "last_seen": "2026-11-03T06:41:27.174681+00:00",
     "archived_at": "2026-11-04T06:08:55.983851+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "75824c368bdd7eb0",
-    "source_id": "nk-social",
-    "company_name": "河北铁运人力资源服务集团有限公司",
-    "title": "乘务员",
-    "location": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/405365?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-02T05:55:49.197974+00:00",
-    "last_seen": "2026-11-02T05:55:49.197974+00:00",
-    "archived_at": "2026-11-03T06:41:27.174681+00:00",
-    "match_score": 10
   },
   {
     "dedup_key": "f16edae9ed9cd2bf",
