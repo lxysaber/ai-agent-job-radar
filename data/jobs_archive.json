@@ -1,5 +1,17 @@
 [
   {
+    "dedup_key": "dd6ace442207c2a5",
+    "source_id": "nk-social",
+    "company_name": "科锐国际",
+    "title": "软件开发工程师【2-4个月年终奖】",
+    "location": "成都",
+    "official_url": "https://www.nowcoder.com/jobs/detail/342568?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-25T05:52:08.925066+00:00",
+    "last_seen": "2026-12-25T05:52:08.925066+00:00",
+    "archived_at": "2026-12-26T05:44:32.572231+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "c83098cd9958f108",
     "source_id": "nk-social",
     "company_name": "志源",
@@ -1246,18 +1258,6 @@
     "last_seen": "2026-12-10T14:22:17.188032+00:00",
     "archived_at": "2026-12-11T14:57:19.532260+00:00",
     "match_score": 20
-  },
-  {
-    "dedup_key": "dd6ace442207c2a5",
-    "source_id": "nk-social",
-    "company_name": "科锐国际",
-    "title": "软件开发工程师【2-4个月年终奖】",
-    "location": "成都",
-    "official_url": "https://www.nowcoder.com/jobs/detail/342568?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-10T14:22:17.188032+00:00",
-    "last_seen": "2026-12-10T14:22:17.188032+00:00",
-    "archived_at": "2026-12-11T14:57:19.532260+00:00",
-    "match_score": 0
   },
   {
     "dedup_key": "e98ff8148a9cf54a",
