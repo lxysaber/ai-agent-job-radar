@@ -1,5 +1,29 @@
 [
   {
+    "dedup_key": "c83098cd9958f108",
+    "source_id": "nk-social",
+    "company_name": "志源",
+    "title": "电源工程师",
+    "location": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/367326?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-26T05:44:32.572231+00:00",
+    "last_seen": "2026-12-26T05:44:32.572231+00:00",
+    "archived_at": "2026-12-27T05:36:01.867707+00:00",
+    "match_score": 10
+  },
+  {
+    "dedup_key": "c980e31029b33d5f",
+    "source_id": "nk-social",
+    "company_name": "深圳市乐有家控股集团有限公司",
+    "title": "数智化财务岗（会计方向）",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476642?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-26T05:44:32.572231+00:00",
+    "last_seen": "2026-12-26T05:44:32.572231+00:00",
+    "archived_at": "2026-12-27T05:36:01.867707+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "dd6ace442207c2a5",
     "source_id": "nk-social",
     "company_name": "科锐国际",
@@ -10,18 +34,6 @@
     "last_seen": "2026-12-25T05:52:08.925066+00:00",
     "archived_at": "2026-12-26T05:44:32.572231+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "c83098cd9958f108",
-    "source_id": "nk-social",
-    "company_name": "志源",
-    "title": "电源工程师",
-    "location": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/367326?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-24T05:56:52.785443+00:00",
-    "last_seen": "2026-12-24T05:56:52.785443+00:00",
-    "archived_at": "2026-12-25T05:52:08.925066+00:00",
-    "match_score": 10
   },
   {
     "dedup_key": "cbd62a6ddd7c03af",
@@ -274,18 +286,6 @@
     "last_seen": "2026-12-21T05:27:00.178466+00:00",
     "archived_at": "2026-12-22T06:38:13.018999+00:00",
     "match_score": 50
-  },
-  {
-    "dedup_key": "c980e31029b33d5f",
-    "source_id": "nk-social",
-    "company_name": "深圳市乐有家控股集团有限公司",
-    "title": "数智化财务岗（会计方向）",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/476642?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-21T05:27:00.178466+00:00",
-    "last_seen": "2026-12-21T05:27:00.178466+00:00",
-    "archived_at": "2026-12-22T06:38:13.018999+00:00",
-    "match_score": 0
   },
   {
     "dedup_key": "d246a15a42d08bc4",
