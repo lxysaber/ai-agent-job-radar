@@ -110,17 +110,17 @@
   "nk-intern": {
     "consecutive_failures": 0,
     "status": "active",
-    "last_success_at": "2026-12-23T07:54:57.368847+00:00",
+    "last_success_at": "2026-12-27T07:53:03.056309+00:00",
     "last_error": "",
     "last_count": 20,
     "peak_count": 160,
     "alert": "抓取量骤降 160→20（疑似部分失效）"
   },
   "sxs-intern": {
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "status": "active",
     "last_success_at": "2026-12-23T07:55:26.538914+00:00",
-    "last_error": "",
+    "last_error": "Error: Page.eval_on_selector_all: Execution context was destroyed, most likely because of a navigation",
     "last_count": 154,
     "peak_count": 155,
     "alert": ""
