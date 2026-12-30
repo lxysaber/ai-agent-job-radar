@@ -1,5 +1,41 @@
 [
   {
+    "dedup_key": "22bf3183aba8ff37",
+    "source_id": "cn-iguopin",
+    "company_name": "中国有色金属建设股份有限公司",
+    "title": "俄语翻译(J10014)",
+    "location": "海外-亚洲",
+    "official_url": "https://www.iguopin.com/job/detail?id=147198076325462510",
+    "first_seen": "2026-10-15T04:31:48.713414+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-30T06:09:21.084539+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "c4c4bde9a0d86581",
+    "source_id": "cn-iguopin",
+    "company_name": "中国有色金属建设股份有限公司",
+    "title": "英语翻译(J10013)",
+    "location": "海外-亚洲",
+    "official_url": "https://www.iguopin.com/job/detail?id=147198182911115753",
+    "first_seen": "2026-10-15T04:31:48.713414+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-30T06:09:21.084539+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "ad1cbf06929069f4",
+    "source_id": "cn-iguopin",
+    "company_name": "中国有色金属建设股份有限公司",
+    "title": "法语翻译(J10110)",
+    "location": "刚果(金)",
+    "official_url": "https://www.iguopin.com/job/detail?id=161787252039486088",
+    "first_seen": "2026-10-15T04:31:48.713414+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-30T06:09:21.084539+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "84f4c68639f97fe7",
     "source_id": "nk-social",
     "company_name": "衡阳镭目科技",
