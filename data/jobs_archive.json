@@ -1,5 +1,185 @@
 [
   {
+    "dedup_key": "59a9df6aff9a0efa",
+    "source_id": "nk-social",
+    "company_name": "京鑫工程",
+    "title": "规划设计工程师",
+    "location": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/400024?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-29T06:58:36.308282+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 10
+  },
+  {
+    "dedup_key": "15fc9dcba5f34a2e",
+    "source_id": "nk-social",
+    "company_name": "上海科之锐人才咨询有限公司",
+    "title": "前端开发工程师",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/304099?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-29T06:58:36.308282+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 20
+  },
+  {
+    "dedup_key": "29b51ec1b1fc3b58",
+    "source_id": "cn-iguopin",
+    "company_name": "中国东方电气集团有限公司",
+    "title": "2026东方电机社招-安技员（强基计划）",
+    "location": "德阳",
+    "official_url": "https://www.iguopin.com/job/detail?id=192072916785957761",
+    "first_seen": "2026-12-29T06:58:36.308282+00:00",
+    "last_seen": "2026-12-30T06:09:21.084539+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "956cb4ed84e07985",
+    "source_id": "cn-iguopin",
+    "company_name": "雄安电子口岸有限公司",
+    "title": "项目管理岗（进口消费品分销渠道拓展、企业福利对公销售方向）",
+    "location": "雄安新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=210079389101066535",
+    "first_seen": "2026-12-13T13:17:47.342139+00:00",
+    "last_seen": "2026-12-30T06:09:21.084539+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "55e23511e927c98a",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "数据产品设计岗",
+    "location": "上海-浦东新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=172996912369107070",
+    "first_seen": "2026-12-02T21:35:54.678382+00:00",
+    "last_seen": "2026-12-30T06:09:21.084539+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "5f0fd293edcecc6e",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "培训管理岗",
+    "location": "上海-浦东新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=172996916261421182",
+    "first_seen": "2026-12-02T21:35:54.678382+00:00",
+    "last_seen": "2026-12-30T06:09:21.084539+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "b460a1ca330cd214",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "子公司财务专员\n (上海、重庆）",
+    "location": "上海-浦东新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=172996917586821246",
+    "first_seen": "2026-12-02T21:35:54.678382+00:00",
+    "last_seen": "2026-12-30T06:09:21.084539+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "4fa2976a3e829c02",
+    "source_id": "cn-iguopin",
+    "company_name": "中国数联物流信息有限公司",
+    "title": "招聘管理岗",
+    "location": "上海-浦东新区",
+    "official_url": "https://www.iguopin.com/job/detail?id=172996916462747774",
+    "first_seen": "2026-12-02T21:35:54.678382+00:00",
+    "last_seen": "2026-12-30T06:09:21.084539+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "579a8854efaf7460",
+    "source_id": "cn-iguopin",
+    "company_name": "中国东方电气集团有限公司",
+    "title": "高级投资经理/投资经理",
+    "location": "成都-郫都区",
+    "official_url": "https://www.iguopin.com/job/detail?id=195268955311443549",
+    "first_seen": "2026-11-18T07:19:40.857090+00:00",
+    "last_seen": "2026-12-30T06:09:21.084539+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "c5ad499205d1750e",
+    "source_id": "nk-social",
+    "company_name": "仲望咨询",
+    "title": "猎头-招聘研究员",
+    "location": "",
+    "official_url": "https://www.nowcoder.com/jobs/detail/468947?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-29T06:58:36.308282+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 10
+  },
+  {
+    "dedup_key": "414531ff190fc95c",
+    "source_id": "nk-social",
+    "company_name": "华为软件技术有限公司",
+    "title": "前端工程师开发工程师",
+    "location": "杭州",
+    "official_url": "https://www.nowcoder.com/jobs/detail/376891?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-29T06:58:36.308282+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "56dc862629566731",
+    "source_id": "nk-social",
+    "company_name": "华为软件技术有限公司",
+    "title": "AI算法工程师",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/378016?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-29T06:58:36.308282+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 102
+  },
+  {
+    "dedup_key": "f2fe1e561f2558df",
+    "source_id": "nk-social",
+    "company_name": "深圳市云启视智能科技有限公司",
+    "title": "元器件销售经理",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/379898?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-29T06:58:36.308282+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "465b9b2bc6556523",
+    "source_id": "nk-social",
+    "company_name": "上海科之锐人才咨询有限公司",
+    "title": "Java开发工程师",
+    "location": "北京",
+    "official_url": "https://www.nowcoder.com/jobs/detail/394288?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2026-12-29T06:58:36.308282+00:00",
+    "last_seen": "2026-12-29T06:58:36.308282+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "b4621e189e0bcae2",
+    "source_id": "cn-iguopin",
+    "company_name": "航天通信中心",
+    "title": "科研计划与项目管理岗",
+    "location": "北京-海淀区",
+    "official_url": "https://www.iguopin.com/job/detail?id=199476635836088513",
+    "first_seen": "2026-10-15T04:31:48.713414+00:00",
+    "last_seen": "2026-12-30T06:09:21.084539+00:00",
+    "archived_at": "2026-12-31T06:08:04.727875+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "22bf3183aba8ff37",
     "source_id": "cn-iguopin",
     "company_name": "中国有色金属建设股份有限公司",
@@ -154,18 +334,6 @@
     "last_seen": "2026-12-27T05:36:01.867707+00:00",
     "archived_at": "2026-12-28T06:12:44.732403+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "59a9df6aff9a0efa",
-    "source_id": "nk-social",
-    "company_name": "京鑫工程",
-    "title": "规划设计工程师",
-    "location": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/400024?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-27T05:36:01.867707+00:00",
-    "last_seen": "2026-12-27T05:36:01.867707+00:00",
-    "archived_at": "2026-12-28T06:12:44.732403+00:00",
-    "match_score": 10
   },
   {
     "dedup_key": "cf6ac945f4974053",
@@ -574,18 +742,6 @@
     "last_seen": "2026-12-20T04:51:55.136530+00:00",
     "archived_at": "2026-12-21T05:27:00.178466+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "15fc9dcba5f34a2e",
-    "source_id": "nk-social",
-    "company_name": "上海科之锐人才咨询有限公司",
-    "title": "前端开发工程师",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/304099?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-18T05:11:27.508518+00:00",
-    "last_seen": "2026-12-18T05:11:27.508518+00:00",
-    "archived_at": "2026-12-20T04:51:55.136530+00:00",
-    "match_score": 20
   },
   {
     "dedup_key": "4c3a63c304978b5a",
@@ -1164,18 +1320,6 @@
     "match_score": 20
   },
   {
-    "dedup_key": "29b51ec1b1fc3b58",
-    "source_id": "cn-iguopin",
-    "company_name": "中国东方电气集团有限公司",
-    "title": "2026东方电机社招-安技员（强基计划）",
-    "location": "德阳",
-    "official_url": "https://www.iguopin.com/job/detail?id=192072916785957761",
-    "first_seen": "2026-10-31T05:33:00.865508+00:00",
-    "last_seen": "2026-12-12T14:43:28.097583+00:00",
-    "archived_at": "2026-12-13T13:17:47.342139+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "c7aa3a247bd0c40a",
     "source_id": "nk-social",
     "company_name": "深圳市乐有家房产交易有限公司下步庙分公司",
@@ -1293,18 +1437,6 @@
     "first_seen": "2026-12-11T14:57:19.532260+00:00",
     "last_seen": "2026-12-11T14:57:19.532260+00:00",
     "archived_at": "2026-12-12T14:43:28.097583+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "956cb4ed84e07985",
-    "source_id": "cn-iguopin",
-    "company_name": "雄安电子口岸有限公司",
-    "title": "项目管理岗（进口消费品分销渠道拓展、企业福利对公销售方向）",
-    "location": "雄安新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=210079389101066535",
-    "first_seen": "2026-12-10T14:22:17.188032+00:00",
-    "last_seen": "2026-12-10T14:22:17.188032+00:00",
-    "archived_at": "2026-12-11T14:57:19.532260+00:00",
     "match_score": 0
   },
   {
@@ -1968,60 +2100,12 @@
     "match_score": 0
   },
   {
-    "dedup_key": "55e23511e927c98a",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "数据产品设计岗",
-    "location": "上海-浦东新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=172996912369107070",
-    "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-11-29T07:16:46.689416+00:00",
-    "archived_at": "2026-11-30T08:07:19.369531+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "5f0fd293edcecc6e",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "培训管理岗",
-    "location": "上海-浦东新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=172996916261421182",
-    "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-11-29T07:16:46.689416+00:00",
-    "archived_at": "2026-11-30T08:07:19.369531+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "865a778b2e44e445",
     "source_id": "cn-iguopin",
     "company_name": "中国数联物流信息有限公司",
     "title": "创新规划处负责人",
     "location": "上海-浦东新区",
     "official_url": "https://www.iguopin.com/job/detail?id=172996913593843838",
-    "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-11-29T07:16:46.689416+00:00",
-    "archived_at": "2026-11-30T08:07:19.369531+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "b460a1ca330cd214",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "子公司财务专员\n (上海、重庆）",
-    "location": "上海-浦东新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=172996917586821246",
-    "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-11-29T07:16:46.689416+00:00",
-    "archived_at": "2026-11-30T08:07:19.369531+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "4fa2976a3e829c02",
-    "source_id": "cn-iguopin",
-    "company_name": "中国数联物流信息有限公司",
-    "title": "招聘管理岗",
-    "location": "上海-浦东新区",
-    "official_url": "https://www.iguopin.com/job/detail?id=172996916462747774",
     "first_seen": "2026-10-15T04:31:48.713414+00:00",
     "last_seen": "2026-11-29T07:16:46.689416+00:00",
     "archived_at": "2026-11-30T08:07:19.369531+00:00",
@@ -3612,18 +3696,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "579a8854efaf7460",
-    "source_id": "cn-iguopin",
-    "company_name": "中国东方电气集团有限公司",
-    "title": "高级投资经理/投资经理",
-    "location": "成都-郫都区",
-    "official_url": "https://www.iguopin.com/job/detail?id=195268955311443549",
-    "first_seen": "2026-10-15T04:31:48.713414+00:00",
-    "last_seen": "2026-10-31T05:33:00.865508+00:00",
-    "archived_at": "2026-11-01T05:56:13.600090+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "88b56464f10388c3",
     "source_id": "cn-iguopin",
     "company_name": "中国东方电气集团有限公司",
@@ -3718,18 +3790,6 @@
     "last_seen": "2026-10-31T05:33:00.865508+00:00",
     "archived_at": "2026-11-01T05:56:13.600090+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "c5ad499205d1750e",
-    "source_id": "nk-social",
-    "company_name": "仲望咨询",
-    "title": "猎头-招聘研究员",
-    "location": "",
-    "official_url": "https://www.nowcoder.com/jobs/detail/468947?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-30T05:40:57.942716+00:00",
-    "last_seen": "2026-10-30T05:40:57.942716+00:00",
-    "archived_at": "2026-10-31T05:33:00.865508+00:00",
-    "match_score": 10
   },
   {
     "dedup_key": "c00abe3725cb6679",
@@ -5964,18 +6024,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "414531ff190fc95c",
-    "source_id": "nk-social",
-    "company_name": "华为软件技术有限公司",
-    "title": "前端工程师开发工程师",
-    "location": "杭州",
-    "official_url": "https://www.nowcoder.com/jobs/detail/376891?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-09-28T05:17:55.357718+00:00",
-    "last_seen": "2026-09-28T05:17:55.357718+00:00",
-    "archived_at": "2026-09-29T05:39:31.448560+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "9cc021c67e4dea8c",
     "source_id": "nk-social",
     "company_name": "广州道朗教育信息咨询有限公司",
@@ -7834,18 +7882,6 @@
     "last_seen": "2026-09-17T04:48:18.057512+00:00",
     "archived_at": "2026-09-18T04:38:16.278547+00:00",
     "match_score": 0
-  },
-  {
-    "dedup_key": "56dc862629566731",
-    "source_id": "nk-social",
-    "company_name": "华为软件技术有限公司",
-    "title": "AI算法工程师",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/378016?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-09-17T04:48:18.057512+00:00",
-    "last_seen": "2026-09-17T04:48:18.057512+00:00",
-    "archived_at": "2026-09-18T04:38:16.278547+00:00",
-    "match_score": 102
   },
   {
     "dedup_key": "de8981c38be98bdc",
