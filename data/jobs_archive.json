@@ -1,5 +1,101 @@
 [
   {
+    "dedup_key": "c980e31029b33d5f",
+    "source_id": "nk-social",
+    "company_name": "深圳市乐有家控股集团有限公司",
+    "title": "数智化财务岗（会计方向）",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/476642?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2027-01-01T06:43:08.430827+00:00",
+    "last_seen": "2027-01-01T06:43:08.430827+00:00",
+    "archived_at": "2027-01-02T05:58:45.318225+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "21c732dd2cfea5d0",
+    "source_id": "nk-social",
+    "company_name": "货拉拉",
+    "title": "产品产品运营",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/458038?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2027-01-01T06:43:08.430827+00:00",
+    "last_seen": "2027-01-01T06:43:08.430827+00:00",
+    "archived_at": "2027-01-02T05:58:45.318225+00:00",
+    "match_score": 62
+  },
+  {
+    "dedup_key": "674cee619c70b2dc",
+    "source_id": "nk-social",
+    "company_name": "埃科光电",
+    "title": "技术性销售",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/124630?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2027-01-01T06:43:08.430827+00:00",
+    "last_seen": "2027-01-01T06:43:08.430827+00:00",
+    "archived_at": "2027-01-02T05:58:45.318225+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "1e9aa710bf163881",
+    "source_id": "nk-social",
+    "company_name": "深圳市乐有家房产交易有限公司下步庙分公司",
+    "title": "房产销售+底薪9000+分成+月休6天+福利",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/339246?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2027-01-01T06:43:08.430827+00:00",
+    "last_seen": "2027-01-01T06:43:08.430827+00:00",
+    "archived_at": "2027-01-02T05:58:45.318225+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "f1db7516e09c26b5",
+    "source_id": "nk-social",
+    "company_name": "深圳市乐有家房产交易有限公司下步庙分公司",
+    "title": "销售助理+大学生团队+无责底薪",
+    "location": "深圳",
+    "official_url": "https://www.nowcoder.com/jobs/detail/338907?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2027-01-01T06:43:08.430827+00:00",
+    "last_seen": "2027-01-01T06:43:08.430827+00:00",
+    "archived_at": "2027-01-02T05:58:45.318225+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "04d33fc44633a25b",
+    "source_id": "nk-social",
+    "company_name": "上海科之锐人才咨询有限公司",
+    "title": "前后端开发/测试（年薪20-40W！！线上面试）",
+    "location": "长沙",
+    "official_url": "https://www.nowcoder.com/jobs/detail/350465?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2027-01-01T06:43:08.430827+00:00",
+    "last_seen": "2027-01-01T06:43:08.430827+00:00",
+    "archived_at": "2027-01-02T05:58:45.318225+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "1ec10ed21f58ec00",
+    "source_id": "nk-social",
+    "company_name": "中国人寿保险股份有限公司重庆市分公司银保支公司",
+    "title": "保险售后服务",
+    "location": "重庆",
+    "official_url": "https://www.nowcoder.com/jobs/detail/478147?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2027-01-01T06:43:08.430827+00:00",
+    "last_seen": "2027-01-01T06:43:08.430827+00:00",
+    "archived_at": "2027-01-02T05:58:45.318225+00:00",
+    "match_score": 0
+  },
+  {
+    "dedup_key": "1425048c6c966d0a",
+    "source_id": "nk-social",
+    "company_name": "北京外企德科人力资源服务上海有限公司",
+    "title": "C++开发工程师",
+    "location": "西安",
+    "official_url": "https://www.nowcoder.com/jobs/detail/411696?deliverSource=1&pageSource=5001&channel=npJobTab",
+    "first_seen": "2027-01-01T06:43:08.430827+00:00",
+    "last_seen": "2027-01-01T06:43:08.430827+00:00",
+    "archived_at": "2027-01-02T05:58:45.318225+00:00",
+    "match_score": 0
+  },
+  {
     "dedup_key": "510d0537eae8bed4",
     "source_id": "nk-social",
     "company_name": "杭州华为企业通信技术有限公司",
@@ -1440,18 +1536,6 @@
     "match_score": 10
   },
   {
-    "dedup_key": "c980e31029b33d5f",
-    "source_id": "nk-social",
-    "company_name": "深圳市乐有家控股集团有限公司",
-    "title": "数智化财务岗（会计方向）",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/476642?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-26T05:44:32.572231+00:00",
-    "last_seen": "2026-12-26T05:44:32.572231+00:00",
-    "archived_at": "2026-12-27T05:36:01.867707+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "dd6ace442207c2a5",
     "source_id": "nk-social",
     "company_name": "科锐国际",
@@ -1512,18 +1596,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "21c732dd2cfea5d0",
-    "source_id": "nk-social",
-    "company_name": "货拉拉",
-    "title": "产品产品运营",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/458038?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-23T05:52:54.999466+00:00",
-    "last_seen": "2026-12-23T05:52:54.999466+00:00",
-    "archived_at": "2026-12-24T05:56:52.785443+00:00",
-    "match_score": 62
-  },
-  {
     "dedup_key": "43edf0620196b605",
     "source_id": "nk-social",
     "company_name": "衡阳镭目科技",
@@ -1546,18 +1618,6 @@
     "last_seen": "2026-12-23T05:52:54.999466+00:00",
     "archived_at": "2026-12-24T05:56:52.785443+00:00",
     "match_score": 90
-  },
-  {
-    "dedup_key": "674cee619c70b2dc",
-    "source_id": "nk-social",
-    "company_name": "埃科光电",
-    "title": "技术性销售",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/124630?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-23T05:52:54.999466+00:00",
-    "last_seen": "2026-12-23T05:52:54.999466+00:00",
-    "archived_at": "2026-12-24T05:56:52.785443+00:00",
-    "match_score": 0
   },
   {
     "dedup_key": "278ede46a2151f46",
@@ -2844,18 +2904,6 @@
     "match_score": 0
   },
   {
-    "dedup_key": "1e9aa710bf163881",
-    "source_id": "nk-social",
-    "company_name": "深圳市乐有家房产交易有限公司下步庙分公司",
-    "title": "房产销售+底薪9000+分成+月休6天+福利",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/339246?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-12-01T15:58:09.055664+00:00",
-    "last_seen": "2026-12-02T21:35:54.678382+00:00",
-    "archived_at": "2026-12-04T01:00:51.161636+00:00",
-    "match_score": 0
-  },
-  {
     "dedup_key": "8e2ab573d23e4591",
     "source_id": "nk-social",
     "company_name": "链家地产",
@@ -3682,18 +3730,6 @@
     "last_seen": "2026-11-18T07:19:40.857090+00:00",
     "archived_at": "2026-11-19T07:16:59.309164+00:00",
     "match_score": 32
-  },
-  {
-    "dedup_key": "f1db7516e09c26b5",
-    "source_id": "nk-social",
-    "company_name": "深圳市乐有家房产交易有限公司下步庙分公司",
-    "title": "销售助理+大学生团队+无责底薪",
-    "location": "深圳",
-    "official_url": "https://www.nowcoder.com/jobs/detail/338907?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-11-18T07:19:40.857090+00:00",
-    "last_seen": "2026-11-18T07:19:40.857090+00:00",
-    "archived_at": "2026-11-19T07:16:59.309164+00:00",
-    "match_score": 0
   },
   {
     "dedup_key": "8cc8f3936c4e55cd",
@@ -5613,18 +5649,6 @@
     "first_seen": "2026-10-17T05:52:42.773365+00:00",
     "last_seen": "2026-10-17T05:52:42.773365+00:00",
     "archived_at": "2026-10-18T04:25:29.060370+00:00",
-    "match_score": 0
-  },
-  {
-    "dedup_key": "04d33fc44633a25b",
-    "source_id": "nk-social",
-    "company_name": "上海科之锐人才咨询有限公司",
-    "title": "前后端开发/测试（年薪20-40W！！线上面试）",
-    "location": "长沙",
-    "official_url": "https://www.nowcoder.com/jobs/detail/350465?deliverSource=1&pageSource=5001&channel=npJobTab",
-    "first_seen": "2026-10-16T04:25:32.271108+00:00",
-    "last_seen": "2026-10-16T04:25:32.271108+00:00",
-    "archived_at": "2026-10-17T05:52:42.773365+00:00",
     "match_score": 0
   },
   {
